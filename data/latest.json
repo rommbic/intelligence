@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T17:34:31.385439+00:00",
+  "generated_at": "2026-11-29T23:53:48.247094+00:00",
   "date": "2026-11-29",
-  "count": 0,
+  "count": 1,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -12,5 +12,21 @@
     "Investment / funding",
     "New product launch"
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Wienerberger's Robot Rollout Cuts Bricks-and-Mortar Labour as Margins Feel the Squeeze - ad-hoc-news.de",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNU1lRd1VDRWZyM3ROREt2ck1JNWlkSnREaXhJZUZqRGRJTG5MbUFKekY5WDMyUHZzRDZzQ2hrRFpwamN2MWJUQ0tWZzB6eG5WNktVQk9nZUNMMzZjYk9SWTZHV0I2ZUR6Tk5ieVZYeDk4SEJxM3AxRjNaRnNrS001dTlSUDhhMDJQZk9mTl96MEVMa2FaRHB1Wmp2LUh3NGFKSDdZMG0ySDl4dmNDSkRMTDJ0WExVZW9CZlFTRmlQcXZPcXItcktiVjF6MWk0dFVaQ1pjSWZ2QTZiYVhJLURjcV9ycW5abU1LV1RKQTRuWQ?oc=5",
+      "source": "ad-hoc-news.de",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNU1lRd1VDRWZyM3ROREt2ck1JNWlkSnREaXhJZUZqRGRJTG5MbUFKekY5WDMyUHZzRDZzQ2hrRFpwamN2MWJUQ0tWZzB6eG5WNktVQk9nZUNMMzZjYk9SWTZHV0I2ZUR6Tk5ieVZYeDk4SEJxM3AxRjNaRnNrS001dTlSUDhhMDJQZk9mTl96MEVMa2FaRHB1Wmp2LUh3NGFKSDdZMG0ySDl4dmNDSkRMTDJ0WExVZW9CZlFTRmlQcXZPcXItcktiVjF6MWk0dFVaQ1pjSWZ2QTZiYVhJLURjcV9ycW5abU1LV1RKQTRuWQ?oc=5\" target=\"_blank\">Wienerberger's Robot Rollout Cuts Bricks-and-Mortar Labour as Margins Feel the Squeeze</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ad-hoc-news.de</font>",
+      "feed_group": "company",
+      "feed_title": "Roofing & Rooflights: Wienerberger \u2026 Xtralite Rooflight (2)",
+      "categories": [],
+      "company": "Wienerberger",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-11-28T15:33:58+00:00",
+      "fingerprint": "1601a714d450b72c3cdc340e95d2cdb396ef3f7f"
+    }
+  ]
 }
