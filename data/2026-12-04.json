@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T09:36:29.540965+00:00",
+  "generated_at": "2026-12-04T15:16:26.659693+00:00",
   "date": "2026-12-04",
-  "count": 13,
+  "count": 15,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -13,41 +13,6 @@
     "New product launch"
   ],
   "items": [
-    {
-      "title": "British Steel acquires Liberty Merchant Bar plant in Scunthorpe with reopening hopes - AOL.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUGlPcFQ1UWJ5TmM3WXNpYUVPelRWZ0NRdUU4MGV0cHZKbGNSZGxqU1hwSE1IWkswbldLSFR4VFRuZjdUSTBWNU9mZmpsN0h2d2xiTlFuVEdVQTB6aVJYbnQtemxFdVB0LV9pSUlGWDN0bDJpS0hQemVZb2JsQnpSNm9UbkMySmtEY0M5ek1R?oc=5",
-      "source": "AOL.co.uk",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOUGlPcFQ1UWJ5TmM3WXNpYUVPelRWZ0NRdUU4MGV0cHZKbGNSZGxqU1hwSE1IWkswbldLSFR4VFRuZjdUSTBWNU9mZmpsN0h2d2xiTlFuVEdVQTB6aVJYbnQtemxFdVB0LV9pSUlGWDN0bDJpS0hQemVZb2JsQnpSNm9UbkMySmtEY0M5ek1R?oc=5\" target=\"_blank\">British Steel acquires Liberty Merchant Bar plant in Scunthorpe with reopening hopes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.co.uk</font>",
-      "feed_group": "company",
-      "feed_title": "Masonry, Concrete & Heavyside: British Steel \u2026 Colinwell Masonry (10)",
-      "categories": [
-        "New facility / expansion",
-        "Acquisition / M&A"
-      ],
-      "company": "British Steel",
-      "score": 10,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-04T09:15:40+00:00",
-      "fingerprint": "bf07c99385e8bcf0e62b0c1dbabf95c71e3342f0"
-    },
-    {
-      "title": "Alstom secures \u00a31.7bn train contract, creating 120 new jobs at Derby factory - The Manufacturer",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWdnVU9jMTl4cUhyMVIxOFEtSEd3bEZjZWgzakNvLXlJTC1yS3NOODhnc3lzQ2dZVFh4VWVUUVJrdUZ0MEdnMmhTYmpqTDlRYThvb2hncWV6RDhRVGVmRXVXU1VlTV81NWtMT21nWUg2cTgtTGdCSkl4aFpGamlzX2IzQkpVblMtZVU2bDFYSHpCVnl2MVVkelFRZy1xOEJTVEptWlh5d0l0RmVHYTY5UlhHQTlyQ2M?oc=5",
-      "source": "The Manufacturer",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWdnVU9jMTl4cUhyMVIxOFEtSEd3bEZjZWgzakNvLXlJTC1yS3NOODhnc3lzQ2dZVFh4VWVUUVJrdUZ0MEdnMmhTYmpqTDlRYThvb2hncWV6RDhRVGVmRXVXU1VlTV81NWtMT21nWUg2cTgtTGdCSkl4aFpGamlzX2IzQkpVblMtZVU2bDFYSHpCVnl2MVVkelFRZy1xOEJTVEptWlh5d0l0RmVHYTY5UlhHQTlyQ2M?oc=5\" target=\"_blank\">Alstom secures \u00a31.7bn train contract, creating 120 new jobs at Derby factory</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Manufacturer</font>",
-      "feed_group": "signal",
-      "feed_title": "New facilities / expansion",
-      "categories": [
-        "Hiring / job creation"
-      ],
-      "company": "",
-      "score": 9,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-04T08:24:17+00:00",
-      "fingerprint": "239d4d9b42e9e4870a94bc90afdd4dbabf88a0f3"
-    },
     {
       "title": "James Hardie Industries Buys Back 95,000 CDIs on 3 December 2026, with 59,500 Remaining - Kalkine",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSDBUcmlXUXp4eHpjSzRFQVh6aEVMMXFSVXViVmF2OXZBMWJjeFJ3MndOLXI4TEtPZWZycURnMDBuYXJLMWcyNVZZZHdJaGhIazk4enhVeG5Yb2hYZDY5MmwzYVJvZ3BwVzF3cHd3R0dva29iWjRWNzgtX2huVEgyTERUNTNOQUtPcG94MlIwOGRta0x0SzNETV9qOU4wMkRjcFlkbzN3WllGQVVRMXZpTE85a1kxZDQ3WXVlZGduMUgxcEtI?oc=5",
@@ -66,21 +31,21 @@
       "fingerprint": "3567096320b2dbf0e4938f92c868587a7dbac106"
     },
     {
-      "title": "James Hardie Industries Buys Back 95,000 CDIs on 2 December 2026 - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMEtFSU0zbjdwYTFFQVJMbmhYS3N3eUd2U1hsQWNKLVQwaW9zbmdaSi1ObUNMSEg0MXRzM0huOUkzdFdsUlVhNUJ1bVFzMW5zaFhDRHd5Z3E2TDRSSGhMYU81eGdhS1Jta2JGcTBtOTZzZ2YxcVBSNHlPSEc4QW4zTUxGa3ZrT2tYM3RtQUNldnd2ek11WWxPQVZLbDVkaWlxbEthRUxxRnQ?oc=5",
-      "source": "Kalkine",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMEtFSU0zbjdwYTFFQVJMbmhYS3N3eUd2U1hsQWNKLVQwaW9zbmdaSi1ObUNMSEg0MXRzM0huOUkzdFdsUlVhNUJ1bVFzMW5zaFhDRHd5Z3E2TDRSSGhMYU81eGdhS1Jta2JGcTBtOTZzZ2YxcVBSNHlPSEc4QW4zTUxGa3ZrT2tYM3RtQUNldnd2ek11WWxPQVZLbDVkaWlxbEthRUxxRnQ?oc=5\" target=\"_blank\">James Hardie Industries Buys Back 95,000 CDIs on 2 December 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kalkine</font>",
+      "title": "Voting Opens for Cupa Pizarras Best of the Best UK Champion 2026 - Roofing Today",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY3ljNkk2TGJUUXY2QmdyaVhHbWdhNkltcGx5Y1BqdlNKdVRXMWs4U1R4d1lReVpuU2k2cXRWaEZzaDVRc1BRTnRYeF8xaERLRE82TVBraVAwN2ZyRTV6ODdXcTJWQ3NvUEQ2M2FpVFFMX08yRHJkLVJZVk9XaklJZmFjakZ4RnQyWUphSm8ydzdaZW1yRDh3?oc=5",
+      "source": "Roofing Today",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPY3ljNkk2TGJUUXY2QmdyaVhHbWdhNkltcGx5Y1BqdlNKdVRXMWs4U1R4d1lReVpuU2k2cXRWaEZzaDVRc1BRTnRYeF8xaERLRE82TVBraVAwN2ZyRTV6ODdXcTJWQ3NvUEQ2M2FpVFFMX08yRHJkLVJZVk9XaklJZmFjakZ4RnQyWUphSm8ydzdaZW1yRDh3?oc=5\" target=\"_blank\">Voting Opens for Cupa Pizarras Best of the Best UK Champion 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roofing Today</font>",
       "feed_group": "company",
-      "feed_title": "Cladding & Facades: Holland & Holland  \u2026 Locker Group (9)",
+      "feed_title": "Roofing & Rooflights: Crest Brick Slate  \u2026 Dreadnought tiles (9)",
       "categories": [
-        "Acquisition / M&A"
+        "New facility / expansion"
       ],
-      "company": "James Hardie",
+      "company": "Cupa Pizarras",
       "score": 9,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-03T02:51:59+00:00",
-      "fingerprint": "2dd1aaeff8f8699a8b7f5cd010edfa9292bbfe07"
+      "published": "2026-12-03T11:40:42+00:00",
+      "fingerprint": "acc6c7a177361a2e2ba22217f61e80571e3b9886"
     },
     {
       "title": "MB Energy acquires UK fuel distributor Compass Energy - Commercial Motor",
@@ -117,6 +82,53 @@
       "fingerprint": "06be8b82b35b825d994f0369dacee403a95a1c11"
     },
     {
+      "title": "Compass Group UK & Ireland named as a supplier on Government Framework - Facilitate Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUFlUjdOUlNpVzdmSmpKQmQ1MnhmVEdhelhPR1cwVTRuOFlTNjhMakpUakQ4RGpXMUJyWXhxYzBBdmwyeFFUNnJOZm4yV2RCOFZ4OThweWxhcmExNHljbmtISjJVbVJ6WXluYkR1WjVOZ0Z1Ull5VFJRUTJxZUVrMkpJTldLUmw4ejBjQjZDMGZqOTJJWGY4Qklvd2ppMVVvaUdBWmNkOW9MZw?oc=5",
+      "source": "Facilitate Magazine",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUFlUjdOUlNpVzdmSmpKQmQ1MnhmVEdhelhPR1cwVTRuOFlTNjhMakpUakQ4RGpXMUJyWXhxYzBBdmwyeFFUNnJOZm4yV2RCOFZ4OThweWxhcmExNHljbmtISjJVbVJ6WXluYkR1WjVOZ0Z1Ull5VFJRUTJxZUVrMkpJTldLUmw4ejBjQjZDMGZqOTJJWGY4Qklvd2ppMVVvaUdBWmNkOW9MZw?oc=5\" target=\"_blank\">Compass Group UK & Ireland named as a supplier on Government Framework</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Facilitate Magazine</font>",
+      "feed_group": "signal",
+      "feed_title": "Contract / supply wins",
+      "categories": [
+        "Contract / supply win"
+      ],
+      "company": "",
+      "score": 6,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-03T15:47:54+00:00",
+      "fingerprint": "978e1ea1ef1d14e730f06fbf669aba56730313d6"
+    },
+    {
+      "title": "Siniat and Specwall join forces - Builders Merchants Journal",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxNEhWY1ROXzVaWU1leThCbUwwZTQwdVhkZEEwQWhYcEs3TW00amhWSzRZY1FPUTRBcVEyS0J2S0ZXN2hHOXpaOHpvRDg1d2piVjNjaXFoVTBzb3V1QXdLU0VfbkhOUUdnZTVPdjd6ZWpCa3VLZUdIdA?oc=5",
+      "source": "Builders Merchants Journal",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBxNEhWY1ROXzVaWU1leThCbUwwZTQwdVhkZEEwQWhYcEs3TW00amhWSzRZY1FPUTRBcVEyS0J2S0ZXN2hHOXpaOHpvRDg1d2piVjNjaXFoVTBzb3V1QXdLU0VfbkhOUUdnZTVPdjd6ZWpCa3VLZUdIdA?oc=5\" target=\"_blank\">Siniat and Specwall join forces</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Builders Merchants Journal</font>",
+      "feed_group": "company",
+      "feed_title": "Building Envelope (other): Siniat \u2026 West Fraser UK (7)",
+      "categories": [],
+      "company": "Siniat",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-04T14:06:24+00:00",
+      "fingerprint": "0cd04be88ae9a8448002fb1b5164ca7bf459ac8d"
+    },
+    {
+      "title": "Unilin Technologies turns flooring designs into sources of digital information - InteriorDaily",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1Y4QUQ3dUNoMEo3WnQ1YjB1Z2kyZzhBb21IV181NDRkWWsyMl9QS3ZuTzZBaDBpeThfMWZYVndtYTRLZEs2MFNRczFndzRVYV92djd1bl9JSTBwTEdnd2NGX0hCYW96dWdMbE5VdEI3b3Q1clRCd29EMV9VdEtWUTBhNVJIVVl3bEFPdzJna1JfZzNSamRTclpIYXFOTEk4amEtTndYcEZrdHhHMG1ycUplVGp6cUlva0tfZDM5ZGNHUDA?oc=5",
+      "source": "InteriorDaily",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1Y4QUQ3dUNoMEo3WnQ1YjB1Z2kyZzhBb21IV181NDRkWWsyMl9QS3ZuTzZBaDBpeThfMWZYVndtYTRLZEs2MFNRczFndzRVYV92djd1bl9JSTBwTEdnd2NGX0hCYW96dWdMbE5VdEI3b3Q1clRCd29EMV9VdEtWUTBhNVJIVVl3bEFPdzJna1JfZzNSamRTclpIYXFOTEk4amEtTndYcEZrdHhHMG1ycUplVGp6cUlva0tfZDM5ZGNHUDA?oc=5\" target=\"_blank\">Unilin Technologies turns flooring designs into sources of digital information</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InteriorDaily</font>",
+      "feed_group": "company",
+      "feed_title": "Flooring & Tiles: Unilin \u2026 Zimmer + Rohde (10)",
+      "categories": [],
+      "company": "Unilin",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-04T10:00:05+00:00",
+      "fingerprint": "2ae3d84160cd02086ebe594b18139ddfaac11097"
+    },
+    {
       "title": "High Performance Adhesives Market To 2035: Lightweighting and Miniaturization Drive Growth - News and Statistics - IndexBox",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHlhV2t6MnppcGJmYWh2RUdxVExzU1puMFdTOVdIX2YwU0Z1ZlFkcGowZjRmZ21MS1lFajdGT29xYU5tMTFvb2VxMjIyZmVhNVlBM2Z2aWM0WTBjZmxrLUFUWHdaOW54SVNYMmp0M1dSVktxRUxJVERPcVlQM2NQcklFOWx6cUQtUUdVRWNPNmJkbTRlUGhzNTluTzdyM1Q2WE5ReWE1TWJaS2cyaVU3XzYxNDdSNy1JUXJnWEpQMFhhdHFsX05ISXVNbEY3QQ?oc=5",
       "source": "IndexBox",
@@ -132,10 +144,10 @@
       "fingerprint": "ca6c6dd84be43ee82f4b9e3e089554b51629e01c"
     },
     {
-      "title": "Neptune Melters - Official Announcement Trailer - YouTube - Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0yZzJhQlpGRmZvS3J0RTdlUGxQNVVDcnd4MWRybjhvNGFBNFEyeS1TU0hrQVU5a1FhaXRB?oc=5",
-      "source": "Howl.Link",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE0yZzJhQlpGRmZvS3J0RTdlUGxQNVVDcnd4MWRybjhvNGFBNFEyeS1TU0hrQVU5a1FhaXRB?oc=5\" target=\"_blank\">Neptune Melters - Official Announcement Trailer - YouTube</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
+      "title": "Neptune Melters - Official Announcement Trailer - IGN Africa",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkMzTXNOTnFCeXdCR1g5bVViOVJUZEZjUEc3QmkzNjFEVWgzOV9DRnk2bTRfREVEd3ExMnlwMWRJcm9xakw2Smc4Z01OeGZFbFlGMHl5SE0yQXBCUzE3WkhDUVdxWlRiSUpBU2V5NW5SZ01iMFI4LTk4aUpiejA0MmZOc0MyTkxiVjlHN2VqdEQ?oc=5",
+      "source": "IGN Africa",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkMzTXNOTnFCeXdCR1g5bVViOVJUZEZjUEc3QmkzNjFEVWgzOV9DRnk2bTRfREVEd3ExMnlwMWRJcm9xakw2Smc4Z01OeGZFbFlGMHl5SE0yQXBCUzE3WkhDUVdxWlRiSUpBU2V5NW5SZ01iMFI4LTk4aUpiejA0MmZOc0MyTkxiVjlHN2VqdEQ?oc=5\" target=\"_blank\">Neptune Melters - Official Announcement Trailer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IGN Africa</font>",
       "feed_group": "company",
       "feed_title": "Kitchens & Bathrooms: MKM Building Suppl \u2026 Q4 Bathrooms (10)",
       "categories": [],
@@ -143,8 +155,8 @@
       "score": 5,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-03T18:38:59+00:00",
-      "fingerprint": "3fffd6eb9d65f8e8e2a9b248ae13e37fa0fe06b5"
+      "published": "2026-12-03T18:24:59+00:00",
+      "fingerprint": "0fb0012998b8de3777803185839f8bce679c974f"
     },
     {
       "title": "New Flat Roofing Academy Launches in Swindon - Roofing Today",
@@ -179,6 +191,21 @@
       "likely_roles": "",
       "published": "2026-12-03T12:09:40+00:00",
       "fingerprint": "a8490d3ef1b56b479aa21944c1b35f030e36e8f5"
+    },
+    {
+      "title": "5G AIM hits \u00a32.1m to help UK manufacturers hasten 5G adoption - Computer Weekly",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjB6YVlDa3lFSHJnTkYtNUR5eHotYmlsOFA3eFMtcjJZeWJLUGhSWHNUV096Q3Q0WWo2VjM5NUxLaWUyVlFwU2NqUEt5VmdvQlB4VVcxYXhoOHVvQTVlWU5YNkNuaDZfTG53YUtmeEdUV1ByMVMwdzhpYU5aNEF4Q085U1g2TEl4RlFrQUlxVzVySEpmRTczVXA3ZlhkYmdNc2RURFdsdXE?oc=5",
+      "source": "Computer Weekly",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjB6YVlDa3lFSHJnTkYtNUR5eHotYmlsOFA3eFMtcjJZeWJLUGhSWHNUV096Q3Q0WWo2VjM5NUxLaWUyVlFwU2NqUEt5VmdvQlB4VVcxYXhoOHVvQTVlWU5YNkNuaDZfTG53YUtmeEdUV1ByMVMwdzhpYU5aNEF4Q085U1g2TEl4RlFrQUlxVzVySEpmRTczVXA3ZlhkYmdNc2RURFdsdXE?oc=5\" target=\"_blank\">5G AIM hits \u00a32.1m to help UK manufacturers hasten 5G adoption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Computer Weekly</font>",
+      "feed_group": "company",
+      "feed_title": "Insulation & Fire Protection: A Proctor Group \u2026 British Gypsum (11)",
+      "categories": [],
+      "company": "",
+      "score": 4,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-04T11:06:20+00:00",
+      "fingerprint": "7fd3648a5763d56362dd3d0970967b6e088d0e96"
     },
     {
       "title": "Cemex to pay $100K to settle EEOC suit over female cement truck driver fired for wearing skirt - CDLLife",
