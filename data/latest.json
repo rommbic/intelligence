@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:16:26.659693+00:00",
+  "generated_at": "2026-12-04T20:35:10.550193+00:00",
   "date": "2026-12-04",
   "count": 15,
   "categories": [
@@ -13,6 +13,23 @@
     "New product launch"
   ],
   "items": [
+    {
+      "title": "Alstom secures \u00a31.7bn train contract, creating 120 new jobs at Derby factory - The Manufacturer",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWdnVU9jMTl4cUhyMVIxOFEtSEd3bEZjZWgzakNvLXlJTC1yS3NOODhnc3lzQ2dZVFh4VWVUUVJrdUZ0MEdnMmhTYmpqTDlRYThvb2hncWV6RDhRVGVmRXVXU1VlTV81NWtMT21nWUg2cTgtTGdCSkl4aFpGamlzX2IzQkpVblMtZVU2bDFYSHpCVnl2MVVkelFRZy1xOEJTVEptWlh5d0l0RmVHYTY5UlhHQTlyQ2M?oc=5",
+      "source": "The Manufacturer",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWdnVU9jMTl4cUhyMVIxOFEtSEd3bEZjZWgzakNvLXlJTC1yS3NOODhnc3lzQ2dZVFh4VWVUUVJrdUZ0MEdnMmhTYmpqTDlRYThvb2hncWV6RDhRVGVmRXVXU1VlTV81NWtMT21nWUg2cTgtTGdCSkl4aFpGamlzX2IzQkpVblMtZVU2bDFYSHpCVnl2MVVkelFRZy1xOEJTVEptWlh5d0l0RmVHYTY5UlhHQTlyQ2M?oc=5\" target=\"_blank\">Alstom secures \u00a31.7bn train contract, creating 120 new jobs at Derby factory</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Manufacturer</font>",
+      "feed_group": "signal",
+      "feed_title": "New facilities / expansion",
+      "categories": [
+        "Hiring / job creation"
+      ],
+      "company": "",
+      "score": 9,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-04T08:24:17+00:00",
+      "fingerprint": "239d4d9b42e9e4870a94bc90afdd4dbabf88a0f3"
+    },
     {
       "title": "James Hardie Industries Buys Back 95,000 CDIs on 3 December 2026, with 59,500 Remaining - Kalkine",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSDBUcmlXUXp4eHpjSzRFQVh6aEVMMXFSVXViVmF2OXZBMWJjeFJ3MndOLXI4TEtPZWZycURnMDBuYXJLMWcyNVZZZHdJaGhIazk4enhVeG5Yb2hYZDY5MmwzYVJvZ3BwVzF3cHd3R0dva29iWjRWNzgtX2huVEgyTERUNTNOQUtPcG94MlIwOGRta0x0SzNETV9qOU4wMkRjcFlkbzN3WllGQVVRMXZpTE85a1kxZDQ3WXVlZGduMUgxcEtI?oc=5",
@@ -65,38 +82,19 @@
       "fingerprint": "11f646c8f8f305ed64d6dfb917b4b49173ed0e20"
     },
     {
-      "title": "UK: Asker Healthcare Group acquires surgical laser distributor Carleton Medical - Investors in Healthcare",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVHk0dVh2bHlPNkpBS3BrMGt1dHViU0kzYUxUMGx4OUx0MTJOZnJOWXIyWlBnQldkNHJZRHhyYnlYZGV3WXpRTWxhNGY4d29BMGVtQjloaEhjWmRNTWRBX3Nqd0ZjZ2QwYVFaV2U2ZGxXYWdaUUVMU2JiU3pkZmN0LWlQN2tfdnFNNmszYXBKVDFCcy1lVnIwS0FwMG9URHhfdWtRVkctVTVaSGJUdmNRVXdCMnFuN19NY3JOYndNeTJyNEVIMjNLaDNMdVVRM2E1WFREODlMNA?oc=5",
-      "source": "Investors in Healthcare",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVHk0dVh2bHlPNkpBS3BrMGt1dHViU0kzYUxUMGx4OUx0MTJOZnJOWXIyWlBnQldkNHJZRHhyYnlYZGV3WXpRTWxhNGY4d29BMGVtQjloaEhjWmRNTWRBX3Nqd0ZjZ2QwYVFaV2U2ZGxXYWdaUUVMU2JiU3pkZmN0LWlQN2tfdnFNNmszYXBKVDFCcy1lVnIwS0FwMG9URHhfdWtRVkctVTVaSGJUdmNRVXdCMnFuN19NY3JOYndNeTJyNEVIMjNLaDNMdVVRM2E1WFREODlMNA?oc=5\" target=\"_blank\">UK: Asker Healthcare Group acquires surgical laser distributor Carleton Medical</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investors in Healthcare</font>",
-      "feed_group": "sector",
-      "feed_title": "Merchants & Distribution \u2014 sector news",
-      "categories": [
-        "Acquisition / M&A"
-      ],
-      "company": "",
-      "score": 8,
+      "title": "Unilin Insulation nears completion of EUR 40 mln factory in Poland - EurobuildCEE",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYm5LdElGTVIya2xObTlkV296MHFjZ3I4T3RubmtudWRBRlpjZjRZM3h1QWhURzVhZGxPY09JSzlXZDJ6UHNOZ2tsczl5aWxyZTdrSXpjbmE1X3BUYm5JZkl5V1RQMjAyN2ZVWnpTb1oyQlU0WXlIeGVGOEk0TWFnOVp0RUhxUkRyRkxjNUMxQ0ZVWnQyN1pFOWg4NGd2cml0NWowSDZrLU4?oc=5",
+      "source": "EurobuildCEE",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYm5LdElGTVIya2xObTlkV296MHFjZ3I4T3RubmtudWRBRlpjZjRZM3h1QWhURzVhZGxPY09JSzlXZDJ6UHNOZ2tsczl5aWxyZTdrSXpjbmE1X3BUYm5JZkl5V1RQMjAyN2ZVWnpTb1oyQlU0WXlIeGVGOEk0TWFnOVp0RUhxUkRyRkxjNUMxQ0ZVWnQyN1pFOWg4NGd2cml0NWowSDZrLU4?oc=5\" target=\"_blank\">Unilin Insulation nears completion of EUR 40 mln factory in Poland</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurobuildCEE</font>",
+      "feed_group": "company",
+      "feed_title": "Flooring & Tiles: Unilin \u2026 Zimmer + Rohde (10)",
+      "categories": [],
+      "company": "Unilin Insulation",
+      "score": 5,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-03T10:30:31+00:00",
-      "fingerprint": "06be8b82b35b825d994f0369dacee403a95a1c11"
-    },
-    {
-      "title": "Compass Group UK & Ireland named as a supplier on Government Framework - Facilitate Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUFlUjdOUlNpVzdmSmpKQmQ1MnhmVEdhelhPR1cwVTRuOFlTNjhMakpUakQ4RGpXMUJyWXhxYzBBdmwyeFFUNnJOZm4yV2RCOFZ4OThweWxhcmExNHljbmtISjJVbVJ6WXluYkR1WjVOZ0Z1Ull5VFJRUTJxZUVrMkpJTldLUmw4ejBjQjZDMGZqOTJJWGY4Qklvd2ppMVVvaUdBWmNkOW9MZw?oc=5",
-      "source": "Facilitate Magazine",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUFlUjdOUlNpVzdmSmpKQmQ1MnhmVEdhelhPR1cwVTRuOFlTNjhMakpUakQ4RGpXMUJyWXhxYzBBdmwyeFFUNnJOZm4yV2RCOFZ4OThweWxhcmExNHljbmtISjJVbVJ6WXluYkR1WjVOZ0Z1Ull5VFJRUTJxZUVrMkpJTldLUmw4ejBjQjZDMGZqOTJJWGY4Qklvd2ppMVVvaUdBWmNkOW9MZw?oc=5\" target=\"_blank\">Compass Group UK & Ireland named as a supplier on Government Framework</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Facilitate Magazine</font>",
-      "feed_group": "signal",
-      "feed_title": "Contract / supply wins",
-      "categories": [
-        "Contract / supply win"
-      ],
-      "company": "",
-      "score": 6,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-03T15:47:54+00:00",
-      "fingerprint": "978e1ea1ef1d14e730f06fbf669aba56730313d6"
+      "published": "2026-12-04T18:19:30+00:00",
+      "fingerprint": "2c2c45253da04d9a882053f9e98a82b272c74579"
     },
     {
       "title": "Siniat and Specwall join forces - Builders Merchants Journal",
@@ -114,10 +112,10 @@
       "fingerprint": "0cd04be88ae9a8448002fb1b5164ca7bf459ac8d"
     },
     {
-      "title": "Unilin Technologies turns flooring designs into sources of digital information - InteriorDaily",
+      "title": "Unilin Technologies turns flooring designs into sources of digital information - Interior Daily",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1Y4QUQ3dUNoMEo3WnQ1YjB1Z2kyZzhBb21IV181NDRkWWsyMl9QS3ZuTzZBaDBpeThfMWZYVndtYTRLZEs2MFNRczFndzRVYV92djd1bl9JSTBwTEdnd2NGX0hCYW96dWdMbE5VdEI3b3Q1clRCd29EMV9VdEtWUTBhNVJIVVl3bEFPdzJna1JfZzNSamRTclpIYXFOTEk4amEtTndYcEZrdHhHMG1ycUplVGp6cUlva0tfZDM5ZGNHUDA?oc=5",
-      "source": "InteriorDaily",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1Y4QUQ3dUNoMEo3WnQ1YjB1Z2kyZzhBb21IV181NDRkWWsyMl9QS3ZuTzZBaDBpeThfMWZYVndtYTRLZEs2MFNRczFndzRVYV92djd1bl9JSTBwTEdnd2NGX0hCYW96dWdMbE5VdEI3b3Q1clRCd29EMV9VdEtWUTBhNVJIVVl3bEFPdzJna1JfZzNSamRTclpIYXFOTEk4amEtTndYcEZrdHhHMG1ycUplVGp6cUlva0tfZDM5ZGNHUDA?oc=5\" target=\"_blank\">Unilin Technologies turns flooring designs into sources of digital information</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InteriorDaily</font>",
+      "source": "Interior Daily",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1Y4QUQ3dUNoMEo3WnQ1YjB1Z2kyZzhBb21IV181NDRkWWsyMl9QS3ZuTzZBaDBpeThfMWZYVndtYTRLZEs2MFNRczFndzRVYV92djd1bl9JSTBwTEdnd2NGX0hCYW96dWdMbE5VdEI3b3Q1clRCd29EMV9VdEtWUTBhNVJIVVl3bEFPdzJna1JfZzNSamRTclpIYXFOTEk4amEtTndYcEZrdHhHMG1ycUplVGp6cUlva0tfZDM5ZGNHUDA?oc=5\" target=\"_blank\">Unilin Technologies turns flooring designs into sources of digital information</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Interior Daily</font>",
       "feed_group": "company",
       "feed_title": "Flooring & Tiles: Unilin \u2026 Zimmer + Rohde (10)",
       "categories": [],
@@ -193,21 +191,6 @@
       "fingerprint": "a8490d3ef1b56b479aa21944c1b35f030e36e8f5"
     },
     {
-      "title": "5G AIM hits \u00a32.1m to help UK manufacturers hasten 5G adoption - Computer Weekly",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjB6YVlDa3lFSHJnTkYtNUR5eHotYmlsOFA3eFMtcjJZeWJLUGhSWHNUV096Q3Q0WWo2VjM5NUxLaWUyVlFwU2NqUEt5VmdvQlB4VVcxYXhoOHVvQTVlWU5YNkNuaDZfTG53YUtmeEdUV1ByMVMwdzhpYU5aNEF4Q085U1g2TEl4RlFrQUlxVzVySEpmRTczVXA3ZlhkYmdNc2RURFdsdXE?oc=5",
-      "source": "Computer Weekly",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjB6YVlDa3lFSHJnTkYtNUR5eHotYmlsOFA3eFMtcjJZeWJLUGhSWHNUV096Q3Q0WWo2VjM5NUxLaWUyVlFwU2NqUEt5VmdvQlB4VVcxYXhoOHVvQTVlWU5YNkNuaDZfTG53YUtmeEdUV1ByMVMwdzhpYU5aNEF4Q085U1g2TEl4RlFrQUlxVzVySEpmRTczVXA3ZlhkYmdNc2RURFdsdXE?oc=5\" target=\"_blank\">5G AIM hits \u00a32.1m to help UK manufacturers hasten 5G adoption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Computer Weekly</font>",
-      "feed_group": "company",
-      "feed_title": "Insulation & Fire Protection: A Proctor Group \u2026 British Gypsum (11)",
-      "categories": [],
-      "company": "",
-      "score": 4,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-04T11:06:20+00:00",
-      "fingerprint": "7fd3648a5763d56362dd3d0970967b6e088d0e96"
-    },
-    {
       "title": "Cemex to pay $100K to settle EEOC suit over female cement truck driver fired for wearing skirt - CDLLife",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3lIdV9Yd2RsLUUzekNCTmlhcTlhMW0zOVVOQmotRy1PMURSZjF1OVIzVjA2THhwaDEzM0IwWDJDVFV5S1JMRlJPejA2TW9IVE45VGZETVZUZ2xRWXY0V2lwbnEzQk93MUJuTWdVUmRuMVhHOFVrbzVyLUl0Q2YwU3o4TFZHbGlUQnhBY1llZkNzUzhDWGhLOVd4MkxuamJ4cXJMSmFTdFlqaGVTWDNGbXFDZ3kwQTl2SGF3?oc=5",
       "source": "CDLLife",
@@ -219,8 +202,23 @@
       "score": 4,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-03T21:27:42+00:00",
+      "published": "2026-12-04T16:18:25+00:00",
       "fingerprint": "12d7a31bedbccdfcdc30d67c297342cb48f2b948"
+    },
+    {
+      "title": "5G AIM hits \u00a32.1m to help UK manufacturers hasten 5G adoption - Computer Weekly",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjB6YVlDa3lFSHJnTkYtNUR5eHotYmlsOFA3eFMtcjJZeWJLUGhSWHNUV096Q3Q0WWo2VjM5NUxLaWUyVlFwU2NqUEt5VmdvQlB4VVcxYXhoOHVvQTVlWU5YNkNuaDZfTG53YUtmeEdUV1ByMVMwdzhpYU5aNEF4Q085U1g2TEl4RlFrQUlxVzVySEpmRTczVXA3ZlhkYmdNc2RURFdsdXE?oc=5",
+      "source": "Computer Weekly",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjB6YVlDa3lFSHJnTkYtNUR5eHotYmlsOFA3eFMtcjJZeWJLUGhSWHNUV096Q3Q0WWo2VjM5NUxLaWUyVlFwU2NqUEt5VmdvQlB4VVcxYXhoOHVvQTVlWU5YNkNuaDZfTG53YUtmeEdUV1ByMVMwdzhpYU5aNEF4Q085U1g2TEl4RlFrQUlxVzVySEpmRTczVXA3ZlhkYmdNc2RURFdsdXE?oc=5\" target=\"_blank\">5G AIM hits \u00a32.1m to help UK manufacturers hasten 5G adoption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Computer Weekly</font>",
+      "feed_group": "company",
+      "feed_title": "Insulation & Fire Protection: A Proctor Group \u2026 British Gypsum (11)",
+      "categories": [],
+      "company": "",
+      "score": 4,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-04T11:10:11+00:00",
+      "fingerprint": "7fd3648a5763d56362dd3d0970967b6e088d0e96"
     },
     {
       "title": "CCF retains CCPI merchant accreditation - Builders Merchants Journal",
