@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T20:21:18.219760+00:00",
+  "generated_at": "2026-12-09T21:34:22.696919+00:00",
   "date": "2026-12-09",
-  "count": 6,
+  "count": 7,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -27,7 +27,7 @@
       "score": 9,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-09T15:07:53+00:00",
+      "published": "2026-12-09T15:38:34+00:00",
       "fingerprint": "867c9cfe56805d4a6c19f80496e50010148deb3c"
     },
     {
@@ -48,6 +48,38 @@
       "fingerprint": "9cbe43cba760499c52e5557f32f37bbb3a059ffb"
     },
     {
+      "title": "Georg Fischer (GF): Consulting manufacturers early to mitigate design risk - https://megaproject.com/",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHdTM1N3REdtUm9QdVBsbE9NT2lheFVWN0FOQmYxOWxIVWVXc2s2VHJ2ZzNMdS1yaG4yN3lNcWVYbmpnX012WWpyYm5UQmRnU3JJVEowcXNCSVF5RnI4TVlBeDc1SjBFXzFKZzQ5bkZCUm5rVmpvQkFwUDB5aldBSmZZcEs1XzBUb3ZtUlB2UnlXQjJqc2pwUGZRcmNZLU9nRV9ZMjNCRGJyeVJHTWc?oc=5",
+      "source": "https://megaproject.com/",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHdTM1N3REdtUm9QdVBsbE9NT2lheFVWN0FOQmYxOWxIVWVXc2s2VHJ2ZzNMdS1yaG4yN3lNcWVYbmpnX012WWpyYm5UQmRnU3JJVEowcXNCSVF5RnI4TVlBeDc1SjBFXzFKZzQ5bkZCUm5rVmpvQkFwUDB5aldBSmZZcEs1XzBUb3ZtUlB2UnlXQjJqc2pwUGZRcmNZLU9nRV9ZMjNCRGJyeVJHTWc?oc=5\" target=\"_blank\">Georg Fischer (GF): Consulting manufacturers early to mitigate design risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://megaproject.com/</font>",
+      "feed_group": "company",
+      "feed_title": "HVAC & Building Services: Frese \u2026 Heat Exchange Grou (11)",
+      "categories": [],
+      "company": "Georg Fischer",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-09T20:17:15+00:00",
+      "fingerprint": "00621085e03e8d693bd8e7f2e5099e69e6faf15c"
+    },
+    {
+      "title": "Retailer Launches Tool Buy-Back Trial - Roofing Today",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QYk0zRkhqVGtZODdBc3Rpa0ZKZVY4SjBrRlpVeFVPamN5MGhiWkVVM0sxS05BcUdkT1BwSHhLNkkwVi1SWXlHb1lsTllzNzE3SUVjandCdHhpRWplcHVfYVlRSi1pWWlBUEVCVFhhWUxzczQ?oc=5",
+      "source": "Roofing Today",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1QYk0zRkhqVGtZODdBc3Rpa0ZKZVY4SjBrRlpVeFVPamN5MGhiWkVVM0sxS05BcUdkT1BwSHhLNkkwVi1SWXlHb1lsTllzNzE3SUVjandCdHhpRWplcHVfYVlRSi1pWWlBUEVCVFhhWUxzczQ?oc=5\" target=\"_blank\">Retailer Launches Tool Buy-Back Trial</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roofing Today</font>",
+      "feed_group": "sector",
+      "feed_title": "Roofing & Rooflights \u2014 sector news",
+      "categories": [
+        "New product launch"
+      ],
+      "company": "",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-09T14:09:09+00:00",
+      "fingerprint": "12744246b95c941e489a8525f3df1a2d0e3c2e18"
+    },
+    {
       "title": "Bosch Prequel Officially Introduces Titus Welliver's Replacement in First Trailer - Comic Book Resources",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFYUxTVDAxczVyUVBOOWh5ZXB2a2lJVm1yR0JFaHYtQUVhMUlPX05lTjNjbGJQeVM2cU1FZkFpamFuTGZJQWZ1VHdRT2VGcVltaDJYb3E2SlFRcmpMbXc?oc=5",
       "source": "Comic Book Resources",
@@ -65,21 +97,6 @@
       "fingerprint": "c1873efa3198f91d145c749ea75e350a3567ed14"
     },
     {
-      "title": "Dr. Lori Campbell To Deliver Commencement Address At Walters State - WGRV.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeE43NHhDeTN2Ylc5akRHZ0lQWFlWMEN2NnFCN3Yxd1QydXRKd1ZIeHA0eDRDN0RYWGRsVDNBNlNKOWJtdzB1S0VBNVZBUGdOOFlSSnNZTDJPbEl1NFk5dDJaS1lwWGJQczlUZ2E2Q0d4dmlzT3U0VTFGelNZMjY1M2UyVFNkWnI2U2JZ?oc=5",
-      "source": "WGRV.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeE43NHhDeTN2Ylc5akRHZ0lQWFlWMEN2NnFCN3Yxd1QydXRKd1ZIeHA0eDRDN0RYWGRsVDNBNlNKOWJtdzB1S0VBNVZBUGdOOFlSSnNZTDJPbEl1NFk5dDJaS1lwWGJQczlUZ2E2Q0d4dmlzT3U0VTFGelNZMjY1M2UyVFNkWnI2U2JZ?oc=5\" target=\"_blank\">Dr. Lori Campbell To Deliver Commencement Address At Walters State</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WGRV.com</font>",
-      "feed_group": "company",
-      "feed_title": "Ceilings, Partitions & Interiors: Walters \u2026 Zentia (4)",
-      "categories": [],
-      "company": "Walters",
-      "score": 5,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-08T13:24:43+00:00",
-      "fingerprint": "41c9c60fd4dd843e9b38fb51260e37080a711357"
-    },
-    {
       "title": "Titus Welliver\u2019s New Bosch Replacement Scores Season 2 Renewal as the Franchise Keeps Thriving - Comic Book Resources",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rUlFLR1ZKMk1uOHFUSjhHZ3pRWGhwSWVta1VyXzZXdjdVWkdHbVhvYkFkUmZGYW9YWHVEV0NlaS1BV183REdSLUNPMkI5SUJkZlVpTzVsYk55MzExMXNHeWZ0UjBRak5BcGc?oc=5",
       "source": "Comic Book Resources",
@@ -91,7 +108,7 @@
       "score": 4,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-09T19:57:33+00:00",
+      "published": "2026-12-09T20:16:55+00:00",
       "fingerprint": "58f46ce96a5e32f450fa3c76b089a063b1445b2d"
     },
     {
