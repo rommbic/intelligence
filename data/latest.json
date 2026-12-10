@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T09:19:44.621288+00:00",
+  "generated_at": "2026-12-10T23:21:41.259528+00:00",
   "date": "2026-12-10",
-  "count": 7,
+  "count": 8,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -31,68 +31,83 @@
       "fingerprint": "867c9cfe56805d4a6c19f80496e50010148deb3c"
     },
     {
-      "title": "Dr. Lori Campbell to Deliver Commencement Address at Walters State - Citizen Tribune",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVhfUktvVHFNYWV1Y1Fzb1AtbjlxejRHTlZYN0NrcVJqWGtHZ0ZTRjBlODZXd1g0VFhYNGk5VDBUQ0IxNVJJaW56a3JUOV9VR0xvWHY1ZlR2WElveFMzakM2Snh1WWVRWjNoTmstdGVJNlllWjNoR0d2U3YyT2RIVWtGeENQbjlwX2FURUNLX01sYkx5dzlqeVdVT3BjRFVvbXFST2FORXZCclU4enFzVkVfSzNmdw?oc=5",
-      "source": "Citizen Tribune",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVhfUktvVHFNYWV1Y1Fzb1AtbjlxejRHTlZYN0NrcVJqWGtHZ0ZTRjBlODZXd1g0VFhYNGk5VDBUQ0IxNVJJaW56a3JUOV9VR0xvWHY1ZlR2WElveFMzakM2Snh1WWVRWjNoTmstdGVJNlllWjNoR0d2U3YyT2RIVWtGeENQbjlwX2FURUNLX01sYkx5dzlqeVdVT3BjRFVvbXFST2FORXZCclU4enFzVkVfSzNmdw?oc=5\" target=\"_blank\">Dr. Lori Campbell to Deliver Commencement Address at Walters State</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Citizen Tribune</font>",
-      "feed_group": "company",
-      "feed_title": "Ceilings, Partitions & Interiors: Walters \u2026 Zentia (4)",
-      "categories": [],
-      "company": "Walters",
-      "score": 5,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-09T22:00:00+00:00",
-      "fingerprint": "41c9c60fd4dd843e9b38fb51260e37080a711357"
-    },
-    {
-      "title": "Retailer Launches Tool Buy-Back Trial - Roofing Today",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QYk0zRkhqVGtZODdBc3Rpa0ZKZVY4SjBrRlpVeFVPamN5MGhiWkVVM0sxS05BcUdkT1BwSHhLNkkwVi1SWXlHb1lsTllzNzE3SUVjandCdHhpRWplcHVfYVlRSi1pWWlBUEVCVFhhWUxzczQ?oc=5",
+      "title": "Triflex UK Celebrates 40 Years of Innovation and Partnership - Roofing Today",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQTB0d3IyS0NCQmJmeGhSVU1uaGowMDVjWTdqc29aZThlbEJURjA5cnRMdTJSanVxSmZPdTduMGttdThBSy1jdzlneGthSnlmZHZKR2QzaWw2UVVsOTF0ZVVCVnc4MDU5NVpKRFdGVjEzUi1WVWppT2JBSEdQTUQ2UFMxaUkzOGNjWGRkaVEzWnFDdw?oc=5",
       "source": "Roofing Today",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1QYk0zRkhqVGtZODdBc3Rpa0ZKZVY4SjBrRlpVeFVPamN5MGhiWkVVM0sxS05BcUdkT1BwSHhLNkkwVi1SWXlHb1lsTllzNzE3SUVjandCdHhpRWplcHVfYVlRSi1pWWlBUEVCVFhhWUxzczQ?oc=5\" target=\"_blank\">Retailer Launches Tool Buy-Back Trial</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roofing Today</font>",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQTB0d3IyS0NCQmJmeGhSVU1uaGowMDVjWTdqc29aZThlbEJURjA5cnRMdTJSanVxSmZPdTduMGttdThBSy1jdzlneGthSnlmZHZKR2QzaWw2UVVsOTF0ZVVCVnc4MDU5NVpKRFdGVjEzUi1WVWppT2JBSEdQTUQ2UFMxaUkzOGNjWGRkaVEzWnFDdw?oc=5\" target=\"_blank\">Triflex UK Celebrates 40 Years of Innovation and Partnership</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roofing Today</font>",
+      "feed_group": "company",
+      "feed_title": "Roofing & Rooflights: Triflex \u2026 Whitesales (12)",
+      "categories": [
+        "Contract / supply win"
+      ],
+      "company": "Triflex",
+      "score": 7,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-10T15:27:45+00:00",
+      "fingerprint": "63e3ba9e869b2aa554ea086c3d8805c1fc19bfb4"
+    },
+    {
+      "title": "Easy Bathrooms Launches Big Christmas Bath Fill-Up Across 160 Showrooms for Food Banks - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdEc3T1BDT0tPT05JR3p0THJybjZ4RVdQangxZTQ5SUVlRDRneUZIUVZwNUs2bnZueEhKNXJuZTZ6WmJraGlIRGhYbXdWSzBCbFBwTVg2Q2I5TG9lQ0h6NWpmNFhGeDNreUZYZWtNei1IU1hYM29KYmlXVmg3Q0xMYlJZbmxyWmxOZDdR?oc=5",
+      "source": "Wisevoter",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdEc3T1BDT0tPT05JR3p0THJybjZ4RVdQangxZTQ5SUVlRDRneUZIUVZwNUs2bnZueEhKNXJuZTZ6WmJraGlIRGhYbXdWSzBCbFBwTVg2Q2I5TG9lQ0h6NWpmNFhGeDNreUZYZWtNei1IU1hYM29KYmlXVmg3Q0xMYlJZbmxyWmxOZDdR?oc=5\" target=\"_blank\">Easy Bathrooms Launches Big Christmas Bath Fill-Up Across 160 Showrooms for Food Banks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wisevoter</font>",
       "feed_group": "sector",
-      "feed_title": "Roofing & Rooflights \u2014 sector news",
+      "feed_title": "Kitchens & Bathrooms \u2014 sector news",
       "categories": [
         "New product launch"
       ],
-      "company": "",
-      "score": 5,
+      "company": "Easy Bathrooms",
+      "score": 6,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-09T14:09:09+00:00",
-      "fingerprint": "12744246b95c941e489a8525f3df1a2d0e3c2e18"
+      "published": "2026-12-10T19:34:00+00:00",
+      "fingerprint": "d444241b6681fa408f3a26db62cb9cbf9fd6d55b"
     },
     {
-      "title": "Bosch Prequel Officially Introduces Titus Welliver's Replacement in First Trailer - Comic Book Resources",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFYUxTVDAxczVyUVBOOWh5ZXB2a2lJVm1yR0JFaHYtQUVhMUlPX05lTjNjbGJQeVM2cU1FZkFpamFuTGZJQWZ1VHdRT2VGcVltaDJYb3E2SlFRcmpMbXc?oc=5",
-      "source": "Comic Book Resources",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFYUxTVDAxczVyUVBOOWh5ZXB2a2lJVm1yR0JFaHYtQUVhMUlPX05lTjNjbGJQeVM2cU1FZkFpamFuTGZJQWZ1VHdRT2VGcVltaDJYb3E2SlFRcmpMbXc?oc=5\" target=\"_blank\">Bosch Prequel Officially Introduces Titus Welliver's Replacement in First Trailer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Comic Book Resources</font>",
+      "title": "Neptune strike on Russian drone manufacturer: three workshops destroyed \u2013 photos - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fQVAwbmt2bFNnNmZkSFd3cGFWSDgtb0JBU0lqRHRENVJWMU5RZVJyS3FwcWVOb1ZJRzI1bUlmZk5rV2dhdTRyeG5nU0hiVzI4ZjRJQ3VNNTg0ZkU2SUJmcWZFMnfSAXBBVV95cUxOaHhIUnlKQWk4SWR5Z1ZIMUhvWEI2SjY0WmhxcnlQQW1rb3U0bWY3S1QxdnlidlJmMUpRbldVMnJ3cGNCREVzYzNTWmNRaXl5T0xleVNSanR2WDF0UTg3WXZSaXJ5OWFpQzRWTzgyZ2ZK?oc=5",
+      "source": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fQVAwbmt2bFNnNmZkSFd3cGFWSDgtb0JBU0lqRHRENVJWMU5RZVJyS3FwcWVOb1ZJRzI1bUlmZk5rV2dhdTRyeG5nU0hiVzI4ZjRJQ3VNNTg0ZkU2SUJmcWZFMnfSAXBBVV95cUxOaHhIUnlKQWk4SWR5Z1ZIMUhvWEI2SjY0WmhxcnlQQW1rb3U0bWY3S1QxdnlidlJmMUpRbldVMnJ3cGNCREVzYzNTWmNRaXl5T0xleVNSanR2WDF0UTg3WXZSaXJ5OWFpQzRWTzgyZ2ZK?oc=5\" target=\"_blank\">Neptune strike on Russian drone manufacturer: three workshops destroyed \u2013 photos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430</font>",
       "feed_group": "company",
-      "feed_title": "Kitchens & Bathrooms: Tavistock Bathroom \u2026 Ultra Finishing (12)",
-      "categories": [
-        "New product launch"
-      ],
-      "company": "",
-      "score": 5,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-08T21:54:15+00:00",
-      "fingerprint": "c1873efa3198f91d145c749ea75e350a3567ed14"
-    },
-    {
-      "title": "Actinver Research - Cement 3Q26: CEMEX Leads, GCC Lags - Smartkarma",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdGE0Y2JvNHd2dGEtYkVsNWpteVRWWGpSYXR6THFsaV9XTTZBTkRZRWJBdnNWQWFzQm9jaXg5akhqbzVTXzFkMGM3YVhiS1FUTDY1b1FnNTlmY3hHR1pDd2VobzlxUWpwdFIxQk1VOTQzTndKaU11TW03ZXMxdzdhN1UwSnUzeGxKd1piWGw2S0dNakl5QjlSV19qU0ZLRk9LZnZNNDVQMmFvMFRmVEJoOVUxb3NoRmVj?oc=5",
-      "source": "Smartkarma",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdGE0Y2JvNHd2dGEtYkVsNWpteVRWWGpSYXR6THFsaV9XTTZBTkRZRWJBdnNWQWFzQm9jaXg5akhqbzVTXzFkMGM3YVhiS1FUTDY1b1FnNTlmY3hHR1pDd2VobzlxUWpwdFIxQk1VOTQzTndKaU11TW03ZXMxdzdhN1UwSnUzeGxKd1piWGw2S0dNakl5QjlSV19qU0ZLRk9LZnZNNDVQMmFvMFRmVEJoOVUxb3NoRmVj?oc=5\" target=\"_blank\">Actinver Research - Cement 3Q26: CEMEX Leads, GCC Lags</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Smartkarma</font>",
-      "feed_group": "company",
-      "feed_title": "Masonry, Concrete & Heavyside: British Steel \u2026 Colinwell Masonry (10)",
+      "feed_title": "Kitchens & Bathrooms: MKM Building Suppl \u2026 Q4 Bathrooms (10)",
       "categories": [],
-      "company": "",
-      "score": 4,
+      "company": "Neptune",
+      "score": 5,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-10T04:00:15+00:00",
-      "fingerprint": "2edd3f2a02169592a3ff39c4ab54926e9d713f72"
+      "published": "2026-12-10T10:52:00+00:00",
+      "fingerprint": "192eb94841e0398104e96e6fbb703fb5652b0768"
+    },
+    {
+      "title": "Neptune missile strike on Molniya drone manufacturer: satellite image confirms destruction of three production workshops - \u041e\u0431\u043e\u0440\u043e\u043d\u043a\u0430",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUQwZmVMZ3EzLXF1T2RmemtXWF9wdThFRW5md1dWNnhReGp5OHJqcTZ4bFZMNFBlcUdYNmNhUWoyc0JQRFR2cW85S1dmVUNaU3B5QjVoT01qNC0zUUV6NUZtMVNOaTlNMkM5dDhzRjhwRmtqd0xheG12TFBENkxLS2VCZ1F3eTZjZDhGajFZd9IBlAFBVV95cUxNZVMwLUxqUlhrNnZlalZWaE02eUdlcVdPdGRNcWNLM3c5dW5LdURpR0g4OFN2U3VianVaR2xmU2VFQ28tUU9jdjlFMzVQN1JSNlJ4T0Y4MWJNMkhTNzRHcjRfbW1STGZmM21CQjgyQ0gtUkJhUk5vRzdzaVpoMy1FSmcwQXA1NFhCSWZzRnFiQlJiMEV0?oc=5",
+      "source": "\u041e\u0431\u043e\u0440\u043e\u043d\u043a\u0430",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUQwZmVMZ3EzLXF1T2RmemtXWF9wdThFRW5md1dWNnhReGp5OHJqcTZ4bFZMNFBlcUdYNmNhUWoyc0JQRFR2cW85S1dmVUNaU3B5QjVoT01qNC0zUUV6NUZtMVNOaTlNMkM5dDhzRjhwRmtqd0xheG12TFBENkxLS2VCZ1F3eTZjZDhGajFZd9IBlAFBVV95cUxNZVMwLUxqUlhrNnZlalZWaE02eUdlcVdPdGRNcWNLM3c5dW5LdURpR0g4OFN2U3VianVaR2xmU2VFQ28tUU9jdjlFMzVQN1JSNlJ4T0Y4MWJNMkhTNzRHcjRfbW1STGZmM21CQjgyQ0gtUkJhUk5vRzdzaVpoMy1FSmcwQXA1NFhCSWZzRnFiQlJiMEV0?oc=5\" target=\"_blank\">Neptune missile strike on Molniya drone manufacturer: satellite image confirms destruction of three production workshops</a>&nbsp;&",
+      "feed_group": "company",
+      "feed_title": "Kitchens & Bathrooms: MKM Building Suppl \u2026 Q4 Bathrooms (10)",
+      "categories": [],
+      "company": "Neptune",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-10T10:46:00+00:00",
+      "fingerprint": "c3f6d1cd38ed80c98debcee5cd4d4c2a7c147844"
+    },
+    {
+      "title": "Georg Fischer (GF): Consulting manufacturers early to mitigate design risk - https://megaproject.com/",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHdTM1N3REdtUm9QdVBsbE9NT2lheFVWN0FOQmYxOWxIVWVXc2s2VHJ2ZzNMdS1yaG4yN3lNcWVYbmpnX012WWpyYm5UQmRnU3JJVEowcXNCSVF5RnI4TVlBeDc1SjBFXzFKZzQ5bkZCUm5rVmpvQkFwUDB5aldBSmZZcEs1XzBUb3ZtUlB2UnlXQjJqc2pwUGZRcmNZLU9nRV9ZMjNCRGJyeVJHTWc?oc=5",
+      "source": "https://megaproject.com/",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHdTM1N3REdtUm9QdVBsbE9NT2lheFVWN0FOQmYxOWxIVWVXc2s2VHJ2ZzNMdS1yaG4yN3lNcWVYbmpnX012WWpyYm5UQmRnU3JJVEowcXNCSVF5RnI4TVlBeDc1SjBFXzFKZzQ5bkZCUm5rVmpvQkFwUDB5aldBSmZZcEs1XzBUb3ZtUlB2UnlXQjJqc2pwUGZRcmNZLU9nRV9ZMjNCRGJyeVJHTWc?oc=5\" target=\"_blank\">Georg Fischer (GF): Consulting manufacturers early to mitigate design risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://megaproject.com/</font>",
+      "feed_group": "company",
+      "feed_title": "HVAC & Building Services: Frese \u2026 Heat Exchange Grou (11)",
+      "categories": [],
+      "company": "Georg Fischer",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-09T20:17:15+00:00",
+      "fingerprint": "00621085e03e8d693bd8e7f2e5099e69e6faf15c"
     },
     {
       "title": "Titus Welliver\u2019s New Bosch Replacement Scores Season 2 Renewal as the Franchise Keeps Thriving - Comic Book Resources",
