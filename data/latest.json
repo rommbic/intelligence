@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T23:21:41.259528+00:00",
-  "date": "2026-12-10",
-  "count": 8,
+  "generated_at": "2026-12-11T05:38:04.412343+00:00",
+  "date": "2026-12-11",
+  "count": 7,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -13,23 +13,6 @@
     "New product launch"
   ],
   "items": [
-    {
-      "title": "Toyota \u201cCertified Supplier\u201d status opens gateway to new profile opportunities and global growth for British Steel - British Steel",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFNMMlFGV3ZxbDF5RjVvWVlsbjZBYWkwUFpJV1h1TGt1dWNrSzhqemI4bGRzUmVPVEh1UFFnMktPOVJTejNnOGNnSFVyNmZPQ2xsRS1ldmxfZUdUTFNHak44M015bmlnLUtGTGxsTVp4cDJNYUV5My1GTF9VRENsUU45cl83OE1XRE5TUXFaQnQ?oc=5",
-      "source": "British Steel",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxORFNMMlFGV3ZxbDF5RjVvWVlsbjZBYWkwUFpJV1h1TGt1dWNrSzhqemI4bGRzUmVPVEh1UFFnMktPOVJTejNnOGNnSFVyNmZPQ2xsRS1ldmxfZUdUTFNHak44M015bmlnLUtGTGxsTVp4cDJNYUV5My1GTF9VRENsUU45cl83OE1XRE5TUXFaQnQ?oc=5\" target=\"_blank\">Toyota \u201cCertified Supplier\u201d status opens gateway to new profile opportunities and global growth for British Steel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">British Steel</font>",
-      "feed_group": "company",
-      "feed_title": "Masonry, Concrete & Heavyside: British Steel \u2026 Colinwell Masonry (10)",
-      "categories": [
-        "New facility / expansion"
-      ],
-      "company": "British Steel",
-      "score": 9,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-09T15:38:34+00:00",
-      "fingerprint": "867c9cfe56805d4a6c19f80496e50010148deb3c"
-    },
     {
       "title": "Triflex UK Celebrates 40 Years of Innovation and Partnership - Roofing Today",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQTB0d3IyS0NCQmJmeGhSVU1uaGowMDVjWTdqc29aZThlbEJURjA5cnRMdTJSanVxSmZPdTduMGttdThBSy1jdzlneGthSnlmZHZKR2QzaWw2UVVsOTF0ZVVCVnc4MDU5NVpKRFdGVjEzUi1WVWppT2JBSEdQTUQ2UFMxaUkzOGNjWGRkaVEzWnFDdw?oc=5",
@@ -46,6 +29,23 @@
       "likely_roles": "",
       "published": "2026-12-10T15:27:45+00:00",
       "fingerprint": "63e3ba9e869b2aa554ea086c3d8805c1fc19bfb4"
+    },
+    {
+      "title": "Easy Bathrooms launches nationwide Christmas campaign across 160 showrooms to support local communities - Retail Times",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ0lXUUdzNDdhbVp4RUhadXB3aERxWHZNTW5tRDAyakJyeHoyTThLR3MzRVVmeGR5ZkxIeFVhX2JhQXo1MHBoN3NzUXJZMktSNzRBaEdyYTNRcDE4Nm43N2tPMF9JeGJPUlBSOWJnRTg2RERfQ0FIekZDX0ZPZVpEeXBwLXFkbDJoQnpGLUlyM01JaGkxZUVfZ0dQNmVfQUpCTDZ6LVEzOV9PMU4tbjRXWVJVSUJVRWphX2liMXk0dUZ6d2VrYUhHRlRR?oc=5",
+      "source": "Retail Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ0lXUUdzNDdhbVp4RUhadXB3aERxWHZNTW5tRDAyakJyeHoyTThLR3MzRVVmeGR5ZkxIeFVhX2JhQXo1MHBoN3NzUXJZMktSNzRBaEdyYTNRcDE4Nm43N2tPMF9JeGJPUlBSOWJnRTg2RERfQ0FIekZDX0ZPZVpEeXBwLXFkbDJoQnpGLUlyM01JaGkxZUVfZ0dQNmVfQUpCTDZ6LVEzOV9PMU4tbjRXWVJVSUJVRWphX2liMXk0dUZ6d2VrYUhHRlRR?oc=5\" target=\"_blank\">Easy Bathrooms launches nationwide Christmas campaign across 160 showrooms to support local communities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Retail Times</font>",
+      "feed_group": "sector",
+      "feed_title": "Kitchens & Bathrooms \u2014 sector news",
+      "categories": [
+        "New product launch"
+      ],
+      "company": "Easy Bathrooms",
+      "score": 6,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-10T20:01:31+00:00",
+      "fingerprint": "4d17ccd697df0064bd501a5786777e7f79493f9f"
     },
     {
       "title": "Easy Bathrooms Launches Big Christmas Bath Fill-Up Across 160 Showrooms for Food Banks - Wisevoter",
@@ -123,21 +123,6 @@
       "likely_roles": "",
       "published": "2026-12-09T20:16:55+00:00",
       "fingerprint": "58f46ce96a5e32f450fa3c76b089a063b1445b2d"
-    },
-    {
-      "title": "The Fate of Titus Welliver\u2019s \u2018Bosch\u2019 Replacement Series Is Officially Confirmed - Collider",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HZTVYdG9zRGhnc2FpTzFkQ19QLXM5RUtvV1YwRGY0RFg2RUVpMmFtMFNXT3hCU3hCbldlcWRNQVZOVmJQY3hhTFpYUDVpZGhkU2hteDU4azA5ODFwUV9N?oc=5",
-      "source": "Collider",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HZTVYdG9zRGhnc2FpTzFkQ19QLXM5RUtvV1YwRGY0RFg2RUVpMmFtMFNXT3hCU3hCbldlcWRNQVZOVmJQY3hhTFpYUDVpZGhkU2hteDU4azA5ODFwUV9N?oc=5\" target=\"_blank\">The Fate of Titus Welliver\u2019s \u2018Bosch\u2019 Replacement Series Is Officially Confirmed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Collider</font>",
-      "feed_group": "company",
-      "feed_title": "Kitchens & Bathrooms: Tavistock Bathroom \u2026 Ultra Finishing (12)",
-      "categories": [],
-      "company": "",
-      "score": 4,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-09T14:07:00+00:00",
-      "fingerprint": "623ae3edbbf417c8afce831ea5ab89173a45ce50"
     }
   ]
 }
