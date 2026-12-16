@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T05:47:49.604306+00:00",
+  "generated_at": "2026-12-16T16:57:30.117050+00:00",
   "date": "2026-12-16",
-  "count": 9,
+  "count": 12,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -13,6 +13,40 @@
     "New product launch"
   ],
   "items": [
+    {
+      "title": "Carlisle builders\u2019 merchant branch planned in major Northern expansion - News & Star",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVZ4Z1B0UHBlMmkxeUszZ2c2WXlkOUVqTVlGd0hRVkozdkc1bEN0WjQ4QWxvc2kyWmFabGI1NUdtWkdVWmtROFVtVDJJdmtzMk8ybjY0T1NfUFM0U21uZmY5aTl3SzBkbklJQktFeVE1RjAtV3I5V0l6ZENWcGp2TXh1T1ZzbXNIMVhXX2pWMWFlbGQ1VTZTQTVrdGNVYTJRSlZXZEtFRQ?oc=5",
+      "source": "News & Star",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVZ4Z1B0UHBlMmkxeUszZ2c2WXlkOUVqTVlGd0hRVkozdkc1bEN0WjQ4QWxvc2kyWmFabGI1NUdtWkdVWmtROFVtVDJJdmtzMk8ybjY0T1NfUFM0U21uZmY5aTl3SzBkbklJQktFeVE1RjAtV3I5V0l6ZENWcGp2TXh1T1ZzbXNIMVhXX2pWMWFlbGQ1VTZTQTVrdGNVYTJRSlZXZEtFRQ?oc=5\" target=\"_blank\">Carlisle builders\u2019 merchant branch planned in major Northern expansion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">News & Star</font>",
+      "feed_group": "signal",
+      "feed_title": "Hiring / job creation",
+      "categories": [
+        "New facility / expansion"
+      ],
+      "company": "",
+      "score": 8,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-16T10:31:49+00:00",
+      "fingerprint": "36a185aca1e9326d847b3fe20f8dde38ad45108f"
+    },
+    {
+      "title": "CLT appoints Lang UK as UK distributor - Inavate",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcG0zcC05aUphbGs4U0gwODE4cGUzMGJSYTBMcl9lTm1UQjdfeEdKeVdhc3MwWXhwM0dwTEpwdnNvSFo2Q0ZYYkRZZTJ6bWhZNTU1N1l2UW5TaTZsMWxXUTZhTFpsMGxUWVFET3l5MVV6ckxUUU9xQmZQUmhLTDFiUE05bDhLcl84c2Zr?oc=5",
+      "source": "Inavate",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcG0zcC05aUphbGs4U0gwODE4cGUzMGJSYTBMcl9lTm1UQjdfeEdKeVdhc3MwWXhwM0dwTEpwdnNvSFo2Q0ZYYkRZZTJ6bWhZNTU1N1l2UW5TaTZsMWxXUTZhTFpsMGxUWVFET3l5MVV6ckxUUU9xQmZQUmhLTDFiUE05bDhLcl84c2Zr?oc=5\" target=\"_blank\">CLT appoints Lang UK as UK distributor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Inavate</font>",
+      "feed_group": "sector",
+      "feed_title": "Merchants & Distribution \u2014 sector news",
+      "categories": [
+        "Leadership appointment"
+      ],
+      "company": "",
+      "score": 8,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-16T10:25:21+00:00",
+      "fingerprint": "6996a9b61bc72aac3fd7387f8cc9d15c439d3315"
+    },
     {
       "title": "Sharpsville manufacturer Functional Devices acquires Maryland company - Inside INdiana Business",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOVBicFZvUDJCYlVzZHk1WTFFTlh5V2xJa3puTUlZcHlic0V6djlzRHZtVnQ4aXRmanlUcDE5d0FJbXRXc2N4M0pHeEZncEk5TjdTT3IxRXk2NTRUMXBZOHFLbVNTTGxmWGFpNlhrejNkQU1jdzNlN3F2NDBGUGZ3Q29teDVnbE5BWkFfeG9QOWliUzJaQkNyR1V3di1jamwtTXQybmluNWdUcmNlUk50QzV0WThRQUE?oc=5",
@@ -65,10 +99,40 @@
       "fingerprint": "3a868bc9c5863e37c53e54244c8db0abc22f4d95"
     },
     {
-      "title": "Lion Finance spin-off that rebuilds Soviet apartment blocks plots Aim IPO - City AM",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmVVMFJZcTJFOWtpSGE4RGhBOERncXBkdVVqSkRoVGVtZi1QS0RZZ0pnQ2lXNjlSd0Z5aUNXMFNZUlViUm5RTE91ZVpsVHFUdzZtQ1BRT1JGZ25MamlMaGhuLTFEWXVxdXNtYnNrcUs1YkVoN2JJU2JCNV9Tb0V6bXlNOGpuaUdLcEhJbnduUkttM3ZkRFBzenJZa2YzUQ?oc=5",
-      "source": "City AM",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxORmVVMFJZcTJFOWtpSGE4RGhBOERncXBkdVVqSkRoVGVtZi1QS0RZZ0pnQ2lXNjlSd0Z5aUNXMFNZUlViUm5RTE91ZVpsVHFUdzZtQ1BRT1JGZ25MamlMaGhuLTFEWXVxdXNtYnNrcUs1YkVoN2JJU2JCNV9Tb0V6bXlNOGpuaUdLcEhJbnduUkttM3ZkRFBzenJZa2YzUQ?oc=5\" target=\"_blank\">Lion Finance spin-off that rebuilds Soviet apartment blocks plots Aim IPO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">City AM</font>",
+      "title": "Cupa Pizarras Best of the Best 2026 Winner Announced - Roofing Today",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaG85ajB2SDk3M2oxeUtZa1hWc25PUzM0ZHRuUTlYWFl3empRT19HUEJHbWtkajkydnlZbzd1Q2lKd2V5QVlYbHhlWExfM1dma19RVE9kd0NuendPS3Q0NDlTV3ZCZDE1SU5ibzAtbGVGR293MFVIU0N4NDBqV2tibnhSMHFDQ2s?oc=5",
+      "source": "Roofing Today",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPaG85ajB2SDk3M2oxeUtZa1hWc25PUzM0ZHRuUTlYWFl3empRT19HUEJHbWtkajkydnlZbzd1Q2lKd2V5QVlYbHhlWExfM1dma19RVE9kd0NuendPS3Q0NDlTV3ZCZDE1SU5ibzAtbGVGR293MFVIU0N4NDBqV2tibnhSMHFDQ2s?oc=5\" target=\"_blank\">Cupa Pizarras Best of the Best 2026 Winner Announced</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roofing Today</font>",
+      "feed_group": "company",
+      "feed_title": "Roofing & Rooflights: Crest Brick Slate  \u2026 Dreadnought tiles (9)",
+      "categories": [],
+      "company": "Cupa Pizarras",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-16T16:25:32+00:00",
+      "fingerprint": "44939dc8a9c4ad0fb5e858192ef8e7cf05982f37"
+    },
+    {
+      "title": "Kingspan Insulated Panels facade solutions for data centres - Architecture & Design",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRFZ3SE42QktxWXEyd0JoaXdwb2VhVExYNnVsOHVZcjEtUlBMd2UwQTJtLUVYSEh6NjdqMkYzY0RPQ0E0cV9yV0pzWFlsMW5VLTdPbUNtbHNablYwQ3RLaUtpT1h3TmJabnNfMElKZmhsSEJqNWQxbU4xM3Atc0pIR3JQeVFHa3kzTllrNHlkSFFpb0h4djVtd2E3V2FVc1E4ejZmeUhob0J2MmpBN1o5cnRHRU5aWnRRTEpaQjY2RkM0VG4zQnh4Sk50cDhiTjI5?oc=5",
+      "source": "Architecture & Design",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRFZ3SE42QktxWXEyd0JoaXdwb2VhVExYNnVsOHVZcjEtUlBMd2UwQTJtLUVYSEh6NjdqMkYzY0RPQ0E0cV9yV0pzWFlsMW5VLTdPbUNtbHNablYwQ3RLaUtpT1h3TmJabnNfMElKZmhsSEJqNWQxbU4xM3Atc0pIR3JQeVFHa3kzTllrNHlkSFFpb0h4djVtd2E3V2FVc1E4ejZmeUhob0J2MmpBN1o5cnRHRU5aWnRRTEpaQjY2RkM0VG4zQnh4Sk50cDhiTjI5?oc=5\" target=\"_blank\">Kingspan Insulated Panels facade solutions for data centres</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Architecture & Design</font>",
+      "feed_group": "company",
+      "feed_title": "Insulation & Fire Protection: Kilwaughter Minera \u2026 Owens Corning (12)",
+      "categories": [],
+      "company": "Kingspan",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-16T02:59:54+00:00",
+      "fingerprint": "6d9385b2c731b0b84997bdd744841cbcaf538c5c"
+    },
+    {
+      "title": "Jeddah\u2019s SAR4.3 Billion Drainage Projects Aim to Reach 67% of Populated Areas - https://houseofsaud.com/",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEdpR2RqSndjRFhlZWI3cFQ2LWNacVlfM2R2MXpnRWo1UWs5Q0V0X1k0YWJUeVpHZjEySFlxRzdCM1hTN2Zab1NMV3drRVFZZE1Vb25va083YlpzOHR0V0V1dVd6Q3pHMlE2bFRxS09ZWjZHT2dOWlJPWjFWX3pmbGtjaEs5cmkwQ1lJNm5xVQ?oc=5",
+      "source": "https://houseofsaud.com/",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEdpR2RqSndjRFhlZWI3cFQ2LWNacVlfM2R2MXpnRWo1UWs5Q0V0X1k0YWJUeVpHZjEySFlxRzdCM1hTN2Zab1NMV3drRVFZZE1Vb25va083YlpzOHR0V0V1dVd6Q3pHMlE2bFRxS09ZWjZHT2dOWlJPWjFWX3pmbGtjaEs5cmkwQ1lJNm5xVQ?oc=5\" target=\"_blank\">Jeddah\u2019s SAR4.3 Billion Drainage Projects Aim to Reach 67% of Populated Areas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
       "feed_group": "company",
       "feed_title": "Insulation & Fire Protection: A Proctor Group \u2026 British Gypsum (11)",
       "categories": [],
@@ -76,8 +140,8 @@
       "score": 4,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-16T01:32:00+00:00",
-      "fingerprint": "8a8f6426fe90d8d96083517ac0a97edb979a66a7"
+      "published": "2026-12-16T09:06:56+00:00",
+      "fingerprint": "e5b1426b3ff9e3cd4885e6b7776de7f4443f364c"
     },
     {
       "title": "Omega Pacific Announces Non-Brokered Private Placement of Critical Minerals Flow-Through Units - Investing News Network",
@@ -125,34 +189,19 @@
       "fingerprint": "74c79308181128dc9cbdbb25e6e3a77eb2f85714"
     },
     {
-      "title": "Omega Pacific plans $1M private placement for B.C. mineral exploration - StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGtQMHRncDQ4c0F5TzVFWFVYVGF5M1JhQ01KUEI1NFktTkhPOEVZZW5KaDJCMFdiQmx5ckt5RnB0eGJxTHFxUFpZREN6SDJ6bUtRRmtwekd2UzZpNHNIbGtBZ0dSdnBOdHFaNGw3d295b1p5eFZmajZMWHRvN0ZQbjdEdnhaMVhfaXR6ZTJvMFQ5czdzQXREQ1QySWEyMmE3TDhHOExPVktMUTM0bUJfQnBvUHo5Uy1MbzBSeDlDdkV3a1lqVFlDVUZKaTdfdw?oc=5",
-      "source": "StreetInsider",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGtQMHRncDQ4c0F5TzVFWFVYVGF5M1JhQ01KUEI1NFktTkhPOEVZZW5KaDJCMFdiQmx5ckt5RnB0eGJxTHFxUFpZREN6SDJ6bUtRRmtwekd2UzZpNHNIbGtBZ0dSdnBOdHFaNGw3d295b1p5eFZmajZMWHRvN0ZQbjdEdnhaMVhfaXR6ZTJvMFQ5czdzQXREQ1QySWEyMmE3TDhHOExPVktMUTM0bUJfQnBvUHo5Uy1MbzBSeDlDdkV3a1lqVFlDVUZKaTdfdw?oc=5\" target=\"_blank\">Omega Pacific plans $1M private placement for B.C. mineral exploration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">StreetInsider</font>",
+      "title": "Lion Finance spin-off that rebuilds Soviet apartment blocks plots Aim IPO - City AM",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmVVMFJZcTJFOWtpSGE4RGhBOERncXBkdVVqSkRoVGVtZi1QS0RZZ0pnQ2lXNjlSd0Z5aUNXMFNZUlViUm5RTE91ZVpsVHFUdzZtQ1BRT1JGZ25MamlMaGhuLTFEWXVxdXNtYnNrcUs1YkVoN2JJU2JCNV9Tb0V6bXlNOGpuaUdLcEhJbnduUkttM3ZkRFBzenJZa2YzUQ?oc=5",
+      "source": "City AM",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxORmVVMFJZcTJFOWtpSGE4RGhBOERncXBkdVVqSkRoVGVtZi1QS0RZZ0pnQ2lXNjlSd0Z5aUNXMFNZUlViUm5RTE91ZVpsVHFUdzZtQ1BRT1JGZ25MamlMaGhuLTFEWXVxdXNtYnNrcUs1YkVoN2JJU2JCNV9Tb0V6bXlNOGpuaUdLcEhJbnduUkttM3ZkRFBzenJZa2YzUQ?oc=5\" target=\"_blank\">Lion Finance spin-off that rebuilds Soviet apartment blocks plots Aim IPO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">City AM</font>",
       "feed_group": "company",
-      "feed_title": "Kitchens & Bathrooms: MKM Building Suppl \u2026 Q4 Bathrooms (10)",
+      "feed_title": "Insulation & Fire Protection: A Proctor Group \u2026 British Gypsum (11)",
       "categories": [],
       "company": "",
       "score": 4,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-15T22:29:38+00:00",
-      "fingerprint": "d79b971e40d7ad2c52e799b49a9bccb8a4f31824"
-    },
-    {
-      "title": "The importance of responsible manufacturing in masonry - The Manufacturer",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXc3am5sdzAxYm5jWnAyVl96emJfSGJCLXZwMWZ4dFY5STEwMV92TUNkeXI4UHBtUENNN2YxMDdDTFdZRklaWDhweWIwTWdxT2FyVGZ0aGZoYlpJN3c4dF92VGZicVd5RjIzU1VoQjNvUk0wdDdRbUlUZEktQXM1RTZfMG9JVG5GYlA3dEJRTHVIU3pKSV96alNpMjc?oc=5",
-      "source": "The Manufacturer",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXc3am5sdzAxYm5jWnAyVl96emJfSGJCLXZwMWZ4dFY5STEwMV92TUNkeXI4UHBtUENNN2YxMDdDTFdZRklaWDhweWIwTWdxT2FyVGZ0aGZoYlpJN3c4dF92VGZicVd5RjIzU1VoQjNvUk0wdDdRbUlUZEktQXM1RTZfMG9JVG5GYlA3dEJRTHVIU3pKSV96alNpMjc?oc=5\" target=\"_blank\">The importance of responsible manufacturing in masonry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Manufacturer</font>",
-      "feed_group": "company",
-      "feed_title": "Cladding & Facades: Eurobrick Systems \u2026 Gilcrest (9)",
-      "categories": [],
-      "company": "",
-      "score": 4,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-14T18:19:54+00:00",
-      "fingerprint": "f59532a816714228f188724de9560f22e24346fb"
+      "published": "2026-12-15T16:37:04+00:00",
+      "fingerprint": "8a8f6426fe90d8d96083517ac0a97edb979a66a7"
     }
   ]
 }
