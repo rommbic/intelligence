@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T23:55:51.813970+00:00",
-  "date": "2026-12-16",
-  "count": 11,
+  "generated_at": "2026-12-17T05:18:41.557741+00:00",
+  "date": "2026-12-17",
+  "count": 9,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -63,23 +63,6 @@
       "likely_roles": "",
       "published": "2026-12-15T21:58:00+00:00",
       "fingerprint": "96dea7cca8ef0c3da8fc4cd63377aa93a8dd40e2"
-    },
-    {
-      "title": "Swiss manufacturer George Fischer takes 83,000 sq ft Coventry site as new UK HQ - TheBusinessDesk.com",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR2VWX2YyZ194cUh4UnlNZWZjR2lOQVZZNWVxcHRaLVNqUGVGaWd3TnQwbkczWWxBejhzSWVxN2diVkZmN2JXNFBVWU9aQXpST3BfSTZQUy1lQVRCdnFDR09qTzJ2Y2V4SmpsamxWRXNXVGszS1V5YW1odDkzRWZiQnpqdEVZM2tjQ0NDajQ0dUlDdFctZGFXeWVuY1BjSjFvQ3J5MUdZT0duR1NKMTNjVndHMUVKTlB6QTY0dzJFVWJ3ZXNoQjdNdXZ2MXJsRGRaelE?oc=5",
-      "source": "TheBusinessDesk.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR2VWX2YyZ194cUh4UnlNZWZjR2lOQVZZNWVxcHRaLVNqUGVGaWd3TnQwbkczWWxBejhzSWVxN2diVkZmN2JXNFBVWU9aQXpST3BfSTZQUy1lQVRCdnFDR09qTzJ2Y2V4SmpsamxWRXNXVGszS1V5YW1odDkzRWZiQnpqdEVZM2tjQ0NDajQ0dUlDdFctZGFXeWVuY1BjSjFvQ3J5MUdZT0duR1NKMTNjVndHMUVKTlB6QTY0dzJFVWJ3ZXNoQjdNdXZ2MXJsRGRaelE?oc=5\" target=\"_blank\">Swiss manufacturer George Fischer takes 83,000 sq ft Coventry site as new UK HQ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TheBusinessDesk.com</font>",
-      "feed_group": "signal",
-      "feed_title": "New facilities / expansion",
-      "categories": [
-        "New facility / expansion"
-      ],
-      "company": "",
-      "score": 8,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-15T16:51:55+00:00",
-      "fingerprint": "2d83eb4fcc664224ac0657a2dcbbb50a8f58cab7"
     },
     {
       "title": "Google DeepMind Launches Lyria 4 with Multi-Turn Music Editing - Unite.AI",
@@ -172,21 +155,6 @@
       "likely_roles": "",
       "published": "2026-12-15T22:50:45+00:00",
       "fingerprint": "d7f991f226749ecc3f6f172d803274320f2ada0b"
-    },
-    {
-      "title": "Lion Finance spin-off that rebuilds Soviet apartment blocks plots Aim IPO - City AM",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmVVMFJZcTJFOWtpSGE4RGhBOERncXBkdVVqSkRoVGVtZi1QS0RZZ0pnQ2lXNjlSd0Z5aUNXMFNZUlViUm5RTE91ZVpsVHFUdzZtQ1BRT1JGZ25MamlMaGhuLTFEWXVxdXNtYnNrcUs1YkVoN2JJU2JCNV9Tb0V6bXlNOGpuaUdLcEhJbnduUkttM3ZkRFBzenJZa2YzUQ?oc=5",
-      "source": "City AM",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxORmVVMFJZcTJFOWtpSGE4RGhBOERncXBkdVVqSkRoVGVtZi1QS0RZZ0pnQ2lXNjlSd0Z5aUNXMFNZUlViUm5RTE91ZVpsVHFUdzZtQ1BRT1JGZ25MamlMaGhuLTFEWXVxdXNtYnNrcUs1YkVoN2JJU2JCNV9Tb0V6bXlNOGpuaUdLcEhJbnduUkttM3ZkRFBzenJZa2YzUQ?oc=5\" target=\"_blank\">Lion Finance spin-off that rebuilds Soviet apartment blocks plots Aim IPO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">City AM</font>",
-      "feed_group": "company",
-      "feed_title": "Insulation & Fire Protection: A Proctor Group \u2026 British Gypsum (11)",
-      "categories": [],
-      "company": "",
-      "score": 4,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-15T16:37:04+00:00",
-      "fingerprint": "8a8f6426fe90d8d96083517ac0a97edb979a66a7"
     }
   ]
 }
