@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T09:21:12.233804+00:00",
+  "generated_at": "2026-12-18T17:34:51.312127+00:00",
   "date": "2026-12-18",
-  "count": 4,
+  "count": 8,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -13,6 +13,23 @@
     "New product launch"
   ],
   "items": [
+    {
+      "title": "Building materials giant appoints Stockport PR agency - Marketing Stockport",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbjdPQVh4VVo1T3RBUHZoaXcyeXJ3QkVpdk1jLTEtcWNiN1VNajlHbGpJN25TWU12OWM1dUxodDV1Y2lLNWlvWDNYN0pXVlFHc3c3T2plT1hlR3lJQjRfZVd4aUxSODNxYWdGdXV5ejdxdEJVTGdvTmZldE1veG54c0hGUXNQS0xUblU0bVZyM3FxbWlUcHJR?oc=5",
+      "source": "Marketing Stockport",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQbjdPQVh4VVo1T3RBUHZoaXcyeXJ3QkVpdk1jLTEtcWNiN1VNajlHbGpJN25TWU12OWM1dUxodDV1Y2lLNWlvWDNYN0pXVlFHc3c3T2plT1hlR3lJQjRfZVd4aUxSODNxYWdGdXV5ejdxdEJVTGdvTmZldE1veG54c0hGUXNQS0xUblU0bVZyM3FxbWlUcHJR?oc=5\" target=\"_blank\">Building materials giant appoints Stockport PR agency</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Marketing Stockport</font>",
+      "feed_group": "signal",
+      "feed_title": "Leadership appointments",
+      "categories": [
+        "Leadership appointment"
+      ],
+      "company": "",
+      "score": 8,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-18T10:00:01+00:00",
+      "fingerprint": "b4f3ea8d0255039d455a79634d74568f204c0dd7"
+    },
     {
       "title": "Kartesia invests in manufacturer Danosa Group - PEI Private Equity",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaktCOVg1dW5QZGxQenNMWVFzd3QwSklvTkt3NU85ZkhBWTA0Q2UwMzREdVBiSmpzRERFd3R0ZUFrZ25ueE9CREV0UnJCY3FLT2R0R3RMMkxiU3kxWnFYZ2l6X3pqZmRabmh4MVJxRDZRakg1M0JaNXNhNXA3ZkNmVEFqdTdxNmZFbVNWZU4zcDhuOEk?oc=5",
@@ -29,6 +46,36 @@
       "likely_roles": "",
       "published": "2026-12-17T13:39:31+00:00",
       "fingerprint": "038692673be24e97005b030dd21ceafb9f17cbad"
+    },
+    {
+      "title": "Minster Champions Product Innovation as One of the First Stockists of Isover StoneLine - Roofing Today",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2phdmdfOEtHUUtxNVRSRmNYNWlPdE1lZU1yRWVxQUQ3Q2F1d3AzUV9KeFNYTUozWTFiQVh5bWhYTW14ZEhJUFpDZ3FIeHZrVG5uelc2U3A5RzFLUkxkZHdHTEhtb0NxbC1sMkl4Q09lbXozdk1ySkpOUDNvWDNfcDlEVG5RY2hjckp3M2hpU0FvS2VmeE5IckEyeXBlbDFBdW9pV004cmNfMlJibnQxNERxZ1Y?oc=5",
+      "source": "Roofing Today",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2phdmdfOEtHUUtxNVRSRmNYNWlPdE1lZU1yRWVxQUQ3Q2F1d3AzUV9KeFNYTUozWTFiQVh5bWhYTW14ZEhJUFpDZ3FIeHZrVG5uelc2U3A5RzFLUkxkZHdHTEhtb0NxbC1sMkl4Q09lbXozdk1ySkpOUDNvWDNfcDlEVG5RY2hjckp3M2hpU0FvS2VmeE5IckEyeXBlbDFBdW9pV004cmNfMlJibnQxNERxZ1Y?oc=5\" target=\"_blank\">Minster Champions Product Innovation as One of the First Stockists of Isover StoneLine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roofing Today</font>",
+      "feed_group": "company",
+      "feed_title": "Ceilings, Partitions & Interiors: Komfort Partitioni \u2026 Optima Systems (11)",
+      "categories": [],
+      "company": "Minster",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-18T16:07:30+00:00",
+      "fingerprint": "869d15939957d1511bf3a8ddc8d48504609cce27"
+    },
+    {
+      "title": "Worcester Bosch partners with Shelter to join the fight against homelessness - Builders' Merchants News",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMi1xSml0V3Q1LUl0aE5NQWxaNUpITzljb2FkNWJjSFNZMHdSMnV0LTJ2RXZJN1R5OXB2Yl9pRnJrSW5PWlctOXBYZko4Uk9nYWc5OFE1WXRnUVJWc3RQN3M1Yy1MT3p6V1pqX08xS2FLWHR6dzh2ZDFpVl9icGVWOW40aXo4RmcwSWR6N1Y0dEROQjc4YW9XYWFkMXNaNl9TRGlmTmtvMDlKN00zNUE1dG42anQ2b2dqRXQ1MQ?oc=5",
+      "source": "Builders' Merchants News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNMi1xSml0V3Q1LUl0aE5NQWxaNUpITzljb2FkNWJjSFNZMHdSMnV0LTJ2RXZJN1R5OXB2Yl9pRnJrSW5PWlctOXBYZko4Uk9nYWc5OFE1WXRnUVJWc3RQN3M1Yy1MT3p6V1pqX08xS2FLWHR6dzh2ZDFpVl9icGVWOW40aXo4RmcwSWR6N1Y0dEROQjc4YW9XYWFkMXNaNl9TRGlmTmtvMDlKN00zNUE1dG42anQ2b2dqRXQ1MQ?oc=5\" target=\"_blank\">Worcester Bosch partners with Shelter to join the fight against homelessness</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Builders' Merchants News</font>",
+      "feed_group": "company",
+      "feed_title": "HVAC & Building Services: Vaillant Group \u2026 Worcester Bosch (12)",
+      "categories": [],
+      "company": "Worcester Bosch",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-18T12:26:15+00:00",
+      "fingerprint": "4b3103864b8012e64f9ea032bda26d4eea47e5be"
     },
     {
       "title": "Kingspan Sponsors IndyCar Team for 2027 Season - Roofing Contractor",
@@ -61,10 +108,25 @@
       "fingerprint": "fd77884301435d909f5b6291ecccdc7f0c291617"
     },
     {
-      "title": "Cemex provides high-strength lightweight concrete to the offshore wind platform WHEEL - Dem\u00f3crata",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWURXQVBjeW1kS1k5WmVvcjFIU3dsMlc5SklJOGg1SVFVZU5OZm9MV1Nfb0FqT094emM2di1wYjlTNW9WNTdDSHRCQjgzVHhvd21DZEtkbFNLT2c0MmtmT2JGUl9ORFlLWmdvZmR1LWx1amxPd1pNdXVxc1E2Z0FqaF93Z1dPcEkweFhZRDExMTRnbVVLOXFKbGZRUzh5Nlp6MVFyY0NXYlZGYWhiVjhuRUt3RFhtVUFNaDNObGM1Y9IBxAFBVV95cUxNVUFVaU5lcFJBSDJEMVVBQUw5S2pJRlBfX0RWUUpfeFptRlB1MUowTndnbVBPckpvOHNnSEI2OFdnR0x5LVNERndEXzNyR2dBcVYtTV9nQjRsLWZjNl9jOG12Xzl5cWx0d3BVUlZ3X0wteE8yNDRSOFdqQjlaTEE0SzlETW5zV2hOdnpUTzMxOTVuRWsyYWJVY1hndnVQT0dSMTBMd3BPUW5FaU5zNXo3UWloSFdPRWRjLW5BTlNwMEczWllZ?oc=5",
-      "source": "Dem\u00f3crata",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOWURXQVBjeW1kS1k5WmVvcjFIU3dsMlc5SklJOGg1SVFVZU5OZm9MV1Nfb0FqT094emM2di1wYjlTNW9WNTdDSHRCQjgzVHhvd21DZEtkbFNLT2c0MmtmT2JGUl9ORFlLWmdvZmR1LWx1amxPd1pNdXVxc1E2Z0FqaF93Z1dPcEkweFhZRDExMTRnbVVLOXFKbGZRUzh5Nlp6MVFyY0NXYlZGYWhiVjhuRUt3RFhtVUFNaDNObGM1Y9IBxAFBVV95cUxNVUFVaU5lcFJBSDJEMVVBQUw5S2pJRlBfX0RWUUpfeFptRlB1MUowTndnbVBPckpvOHNnSEI2OFdnR0x5LVNERndEXzNyR2dBcVYtTV9nQjRsLWZjNl9jOG12Xzl5cWx0d3BVUlZ3X0wteE8yNDRSOFdqQjlaTEE0SzlETW5zV2hOdnpUTzMxOTVuRWsyYWJVY1hndnVQT0dSMTBMd3BPUW5FaU5zNXo3UWloSFdPRWRjLW5BTlNwMEczWllZ?oc=5\" target=\"_blank\">Cem",
+      "title": "EU machinery standards aim to cut costs for manufacturers in 2027 - Agriland",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX0ViNmM0X25SZC1BVnpBNVlBalV5N1NZNTV6MDBRNDBRMVZjVzBNb0FVQWEyYi1vaG55dzBRVHFaRGV5dmhjakxVUGR0Nzh3dDUxei05YnR4OHprMllocF9LY2MxZFM0ZjEtQTJWOHR2R1hFWkFUTzBMRldKZTNZazM3YkNWYW5WTlBJQnVLbkg1SkRhcU9yMFV6M2x6a2paSHJyWTFn?oc=5",
+      "source": "Agriland",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOX0ViNmM0X25SZC1BVnpBNVlBalV5N1NZNTV6MDBRNDBRMVZjVzBNb0FVQWEyYi1vaG55dzBRVHFaRGV5dmhjakxVUGR0Nzh3dDUxei05YnR4OHprMllocF9LY2MxZFM0ZjEtQTJWOHR2R1hFWkFUTzBMRldKZTNZazM3YkNWYW5WTlBJQnVLbkg1SkRhcU9yMFV6M2x6a2paSHJyWTFn?oc=5\" target=\"_blank\">EU machinery standards aim to cut costs for manufacturers in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Agriland</font>",
+      "feed_group": "company",
+      "feed_title": "Insulation & Fire Protection: A Proctor Group \u2026 British Gypsum (11)",
+      "categories": [],
+      "company": "",
+      "score": 4,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-18T14:00:00+00:00",
+      "fingerprint": "2ca2a5e717669ee4023a0d4f9403cc8865735b31"
+    },
+    {
+      "title": "Low-carbon concrete innovators win Cemex Ventures awards - Agg-Net",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONXhmS1NEeEs5X2pFMWJXRFNISWFPMGhWY0pDN3RQcHJtZE8tWno5RER1WkhqcUhQWmQ2ejBLM28tNzBKQzRjek1rN0stX01FTXdLejV0aFpEb0swdlBpSWNvbkhFNE42eWpSbVNybmRQZzREdGtXTVRWeF9aWDlLWlV6dGtQLWI3cVI5YWJn?oc=5",
+      "source": "Agg-Net",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxONXhmS1NEeEs5X2pFMWJXRFNISWFPMGhWY0pDN3RQcHJtZE8tWno5RER1WkhqcUhQWmQ2ejBLM28tNzBKQzRjek1rN0stX01FTXdLejV0aFpEb0swdlBpSWNvbkhFNE42eWpSbVNybmRQZzREdGtXTVRWeF9aWDlLWlV6dGtQLWI3cVI5YWJn?oc=5\" target=\"_blank\">Low-carbon concrete innovators win Cemex Ventures awards</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Agg-Net</font>",
       "feed_group": "company",
       "feed_title": "Masonry, Concrete & Heavyside: British Steel \u2026 Colinwell Masonry (10)",
       "categories": [],
@@ -72,8 +134,8 @@
       "score": 4,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-17T16:00:50+00:00",
-      "fingerprint": "9ca98e5afdf8c786ec1a704a4b4cb973ad06f405"
+      "published": "2026-12-18T09:23:49+00:00",
+      "fingerprint": "0655ba1fb5a5b9ab56c4b5290e42ba5e68858766"
     }
   ]
 }
