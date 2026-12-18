@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T00:41:55.833974+00:00",
+  "generated_at": "2026-12-18T09:21:12.233804+00:00",
   "date": "2026-12-18",
-  "count": 0,
+  "count": 4,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -12,5 +12,68 @@
     "Investment / funding",
     "New product launch"
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Kartesia invests in manufacturer Danosa Group - PEI Private Equity",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaktCOVg1dW5QZGxQenNMWVFzd3QwSklvTkt3NU85ZkhBWTA0Q2UwMzREdVBiSmpzRERFd3R0ZUFrZ25ueE9CREV0UnJCY3FLT2R0R3RMMkxiU3kxWnFYZ2l6X3pqZmRabmh4MVJxRDZRakg1M0JaNXNhNXA3ZkNmVEFqdTdxNmZFbVNWZU4zcDhuOEk?oc=5",
+      "source": "PEI Private Equity",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOaktCOVg1dW5QZGxQenNMWVFzd3QwSklvTkt3NU85ZkhBWTA0Q2UwMzREdVBiSmpzRERFd3R0ZUFrZ25ueE9CREV0UnJCY3FLT2R0R3RMMkxiU3kxWnFYZ2l6X3pqZmRabmh4MVJxRDZRakg1M0JaNXNhNXA3ZkNmVEFqdTdxNmZFbVNWZU4zcDhuOEk?oc=5\" target=\"_blank\">Kartesia invests in manufacturer Danosa Group</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PEI Private Equity</font>",
+      "feed_group": "sector",
+      "feed_title": "Sealants, Adhesives & Waterproofing \u2014 sector news",
+      "categories": [
+        "Investment / funding"
+      ],
+      "company": "Danosa",
+      "score": 7,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-17T13:39:31+00:00",
+      "fingerprint": "038692673be24e97005b030dd21ceafb9f17cbad"
+    },
+    {
+      "title": "Kingspan Sponsors IndyCar Team for 2027 Season - Roofing Contractor",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMElLS3pqMWVDM0pXRlRfbUtBUXQxcXhYeUN4ZWxZT3RlVWRyRWdiUUlwZVRXaXJpcmE4d1ZCWTNFWEc2a21CVVNCbjBIQzIyZjBrSlB2R2ZMeFFhSlNIM0hiNjAxMUJXZGZPZ1QtTTA2XzBYVTlNdHJaa2NIU0ZrZ1ltQVFYMVNCdWJka3ZiWGRaRUh6S0RTdEhqS1Q?oc=5",
+      "source": "Roofing Contractor",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNMElLS3pqMWVDM0pXRlRfbUtBUXQxcXhYeUN4ZWxZT3RlVWRyRWdiUUlwZVRXaXJpcmE4d1ZCWTNFWEc2a21CVVNCbjBIQzIyZjBrSlB2R2ZMeFFhSlNIM0hiNjAxMUJXZGZPZ1QtTTA2XzBYVTlNdHJaa2NIU0ZrZ1ltQVFYMVNCdWJka3ZiWGRaRUh6S0RTdEhqS1Q?oc=5\" target=\"_blank\">Kingspan Sponsors IndyCar Team for 2027 Season</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roofing Contractor</font>",
+      "feed_group": "company",
+      "feed_title": "Insulation & Fire Protection: Kilwaughter Minera \u2026 Owens Corning (12)",
+      "categories": [],
+      "company": "Kingspan",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-17T20:00:00+00:00",
+      "fingerprint": "16f94f42b614f01fbd7e2db988981bf3e4549364"
+    },
+    {
+      "title": "Worcester Bosch partners with Shelter - Builders Merchants Journal",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzFZUHVmSG1zb212ZF9Ea1RFZWRyZ2hMR0c1dDdqc25fZ1ZSRmJWeVNDOFVTZU8yWHFLeU9QREkwMkdwbzFYM1RSb3B1SnZEZDVuR1k0WXZhUzJBU0h1c1RLN2FkU0VIMmFRT0s5eXZpYmxVQk9wNW9tX0w4bnFRWQ?oc=5",
+      "source": "Builders Merchants Journal",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzFZUHVmSG1zb212ZF9Ea1RFZWRyZ2hMR0c1dDdqc25fZ1ZSRmJWeVNDOFVTZU8yWHFLeU9QREkwMkdwbzFYM1RSb3B1SnZEZDVuR1k0WXZhUzJBU0h1c1RLN2FkU0VIMmFRT0s5eXZpYmxVQk9wNW9tX0w4bnFRWQ?oc=5\" target=\"_blank\">Worcester Bosch partners with Shelter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Builders Merchants Journal</font>",
+      "feed_group": "company",
+      "feed_title": "HVAC & Building Services: Vaillant Group \u2026 Worcester Bosch (12)",
+      "categories": [],
+      "company": "Worcester Bosch",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-17T10:06:47+00:00",
+      "fingerprint": "fd77884301435d909f5b6291ecccdc7f0c291617"
+    },
+    {
+      "title": "Cemex provides high-strength lightweight concrete to the offshore wind platform WHEEL - Dem\u00f3crata",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWURXQVBjeW1kS1k5WmVvcjFIU3dsMlc5SklJOGg1SVFVZU5OZm9MV1Nfb0FqT094emM2di1wYjlTNW9WNTdDSHRCQjgzVHhvd21DZEtkbFNLT2c0MmtmT2JGUl9ORFlLWmdvZmR1LWx1amxPd1pNdXVxc1E2Z0FqaF93Z1dPcEkweFhZRDExMTRnbVVLOXFKbGZRUzh5Nlp6MVFyY0NXYlZGYWhiVjhuRUt3RFhtVUFNaDNObGM1Y9IBxAFBVV95cUxNVUFVaU5lcFJBSDJEMVVBQUw5S2pJRlBfX0RWUUpfeFptRlB1MUowTndnbVBPckpvOHNnSEI2OFdnR0x5LVNERndEXzNyR2dBcVYtTV9nQjRsLWZjNl9jOG12Xzl5cWx0d3BVUlZ3X0wteE8yNDRSOFdqQjlaTEE0SzlETW5zV2hOdnpUTzMxOTVuRWsyYWJVY1hndnVQT0dSMTBMd3BPUW5FaU5zNXo3UWloSFdPRWRjLW5BTlNwMEczWllZ?oc=5",
+      "source": "Dem\u00f3crata",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOWURXQVBjeW1kS1k5WmVvcjFIU3dsMlc5SklJOGg1SVFVZU5OZm9MV1Nfb0FqT094emM2di1wYjlTNW9WNTdDSHRCQjgzVHhvd21DZEtkbFNLT2c0MmtmT2JGUl9ORFlLWmdvZmR1LWx1amxPd1pNdXVxc1E2Z0FqaF93Z1dPcEkweFhZRDExMTRnbVVLOXFKbGZRUzh5Nlp6MVFyY0NXYlZGYWhiVjhuRUt3RFhtVUFNaDNObGM1Y9IBxAFBVV95cUxNVUFVaU5lcFJBSDJEMVVBQUw5S2pJRlBfX0RWUUpfeFptRlB1MUowTndnbVBPckpvOHNnSEI2OFdnR0x5LVNERndEXzNyR2dBcVYtTV9nQjRsLWZjNl9jOG12Xzl5cWx0d3BVUlZ3X0wteE8yNDRSOFdqQjlaTEE0SzlETW5zV2hOdnpUTzMxOTVuRWsyYWJVY1hndnVQT0dSMTBMd3BPUW5FaU5zNXo3UWloSFdPRWRjLW5BTlNwMEczWllZ?oc=5\" target=\"_blank\">Cem",
+      "feed_group": "company",
+      "feed_title": "Masonry, Concrete & Heavyside: British Steel \u2026 Colinwell Masonry (10)",
+      "categories": [],
+      "company": "",
+      "score": 4,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-17T16:00:50+00:00",
+      "fingerprint": "9ca98e5afdf8c786ec1a704a4b4cb973ad06f405"
+    }
+  ]
 }
