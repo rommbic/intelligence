@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T04:37:21.878614+00:00",
+  "generated_at": "2026-12-19T11:45:52.860519+00:00",
   "date": "2026-12-19",
-  "count": 6,
+  "count": 5,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -13,6 +13,23 @@
     "New product launch"
   ],
   "items": [
+    {
+      "title": "ARC Building Solutions appoints new chief executive - Insider Media Ltd",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemZsN0R6VGFiS3NpMl9qV29WRXc5SExnTExhbzhTNWV0YTh1UUJVVEVXN0Q5cGhXSHVyZURpdEZ6dVlJeEVldTBEN3lHTGxFMkplTndWeklhSDhEcjlfVzFtVEZzbTItOWZiSk4zdUN0aTNzTlBFMlRleHRUOXJoX3pUck1wSVVvQXVJa2gwT3ByajBiREZCT3c3dw?oc=5",
+      "source": "Insider Media Ltd",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNemZsN0R6VGFiS3NpMl9qV29WRXc5SExnTExhbzhTNWV0YTh1UUJVVEVXN0Q5cGhXSHVyZURpdEZ6dVlJeEVldTBEN3lHTGxFMkplTndWeklhSDhEcjlfVzFtVEZzbTItOWZiSk4zdUN0aTNzTlBFMlRleHRUOXJoX3pUck1wSVVvQXVJa2gwT3ByajBiREZCT3c3dw?oc=5\" target=\"_blank\">ARC Building Solutions appoints new chief executive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Insider Media Ltd</font>",
+      "feed_group": "company",
+      "feed_title": "Insulation & Fire Protection: A Proctor Group \u2026 British Gypsum (11)",
+      "categories": [
+        "Leadership appointment"
+      ],
+      "company": "ARC Building Solutions",
+      "score": 9,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-19T06:05:14+00:00",
+      "fingerprint": "fbaff76bf4b5898c6df7893bc1dffeab8bcc7e92"
+    },
     {
       "title": "Building materials giant appoints Stockport PR agency - Marketing Stockport",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbjdPQVh4VVo1T3RBUHZoaXcyeXJ3QkVpdk1jLTEtcWNiN1VNajlHbGpJN25TWU12OWM1dUxodDV1Y2lLNWlvWDNYN0pXVlFHc3c3T2plT1hlR3lJQjRfZVd4aUxSODNxYWdGdXV5ejdxdEJVTGdvTmZldE1veG54c0hGUXNQS0xUblU0bVZyM3FxbWlUcHJR?oc=5",
@@ -59,36 +76,6 @@
       "likely_roles": "",
       "published": "2026-12-18T12:35:46+00:00",
       "fingerprint": "4b3103864b8012e64f9ea032bda26d4eea47e5be"
-    },
-    {
-      "title": "Kingspan Sponsors IndyCar Team for 2027 Season - Roofing Contractor",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMElLS3pqMWVDM0pXRlRfbUtBUXQxcXhYeUN4ZWxZT3RlVWRyRWdiUUlwZVRXaXJpcmE4d1ZCWTNFWEc2a21CVVNCbjBIQzIyZjBrSlB2R2ZMeFFhSlNIM0hiNjAxMUJXZGZPZ1QtTTA2XzBYVTlNdHJaa2NIU0ZrZ1ltQVFYMVNCdWJka3ZiWGRaRUh6S0RTdEhqS1Q?oc=5",
-      "source": "Roofing Contractor",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNMElLS3pqMWVDM0pXRlRfbUtBUXQxcXhYeUN4ZWxZT3RlVWRyRWdiUUlwZVRXaXJpcmE4d1ZCWTNFWEc2a21CVVNCbjBIQzIyZjBrSlB2R2ZMeFFhSlNIM0hiNjAxMUJXZGZPZ1QtTTA2XzBYVTlNdHJaa2NIU0ZrZ1ltQVFYMVNCdWJka3ZiWGRaRUh6S0RTdEhqS1Q?oc=5\" target=\"_blank\">Kingspan Sponsors IndyCar Team for 2027 Season</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roofing Contractor</font>",
-      "feed_group": "company",
-      "feed_title": "Insulation & Fire Protection: Kilwaughter Minera \u2026 Owens Corning (12)",
-      "categories": [],
-      "company": "Kingspan",
-      "score": 5,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-17T20:00:00+00:00",
-      "fingerprint": "16f94f42b614f01fbd7e2db988981bf3e4549364"
-    },
-    {
-      "title": "EU machinery standards aim to cut costs for manufacturers in 2027 - Agriland",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX0ViNmM0X25SZC1BVnpBNVlBalV5N1NZNTV6MDBRNDBRMVZjVzBNb0FVQWEyYi1vaG55dzBRVHFaRGV5dmhjakxVUGR0Nzh3dDUxei05YnR4OHprMllocF9LY2MxZFM0ZjEtQTJWOHR2R1hFWkFUTzBMRldKZTNZazM3YkNWYW5WTlBJQnVLbkg1SkRhcU9yMFV6M2x6a2paSHJyWTFn?oc=5",
-      "source": "Agriland",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOX0ViNmM0X25SZC1BVnpBNVlBalV5N1NZNTV6MDBRNDBRMVZjVzBNb0FVQWEyYi1vaG55dzBRVHFaRGV5dmhjakxVUGR0Nzh3dDUxei05YnR4OHprMllocF9LY2MxZFM0ZjEtQTJWOHR2R1hFWkFUTzBMRldKZTNZazM3YkNWYW5WTlBJQnVLbkg1SkRhcU9yMFV6M2x6a2paSHJyWTFn?oc=5\" target=\"_blank\">EU machinery standards aim to cut costs for manufacturers in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Agriland</font>",
-      "feed_group": "company",
-      "feed_title": "Insulation & Fire Protection: A Proctor Group \u2026 British Gypsum (11)",
-      "categories": [],
-      "company": "",
-      "score": 4,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-18T14:00:00+00:00",
-      "fingerprint": "2ca2a5e717669ee4023a0d4f9403cc8865735b31"
     },
     {
       "title": "Low-carbon concrete innovators win Cemex Ventures awards - Agg-Net",
