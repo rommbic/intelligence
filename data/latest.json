@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T04:53:08.625290+00:00",
+  "generated_at": "2026-12-21T14:43:38.684612+00:00",
   "date": "2026-12-21",
-  "count": 3,
+  "count": 6,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -13,6 +13,23 @@
     "New product launch"
   ],
   "items": [
+    {
+      "title": "Burton Roofing Merchants Appoints Jon Smith as Managing Director - Roofing Today",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmtPYWhVMjdhOUp4cm80ckg5RGRXcGNCMXpIaXltMVc5eGtJcWJXOFVjbVVTR01OaWJHZEotRjZ2dDhuZEw5U1drWTdkb0dYTjNsam4yeUJEeTY5aGNfOHl6QnZ2RGNIQUcwYUVQcTFpd0pwR1Fsck00Yjl3dGR3anRGN2FqNWdPTXRPZzhzVkt6bVZSb1NZ?oc=5",
+      "source": "Roofing Today",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmtPYWhVMjdhOUp4cm80ckg5RGRXcGNCMXpIaXltMVc5eGtJcWJXOFVjbVVTR01OaWJHZEotRjZ2dDhuZEw5U1drWTdkb0dYTjNsam4yeUJEeTY5aGNfOHl6QnZ2RGNIQUcwYUVQcTFpd0pwR1Fsck00Yjl3dGR3anRGN2FqNWdPTXRPZzhzVkt6bVZSb1NZ?oc=5\" target=\"_blank\">Burton Roofing Merchants Appoints Jon Smith as Managing Director</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roofing Today</font>",
+      "feed_group": "company",
+      "feed_title": "Merchants & Distribution: Burton Roofing \u2026 Civils Store (9)",
+      "categories": [
+        "Leadership appointment"
+      ],
+      "company": "Burton Roofing",
+      "score": 9,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-21T12:20:45+00:00",
+      "fingerprint": "044fd93b4b66868e226ea27c6b23e0caf31bc207"
+    },
     {
       "title": "James Hardie Industries Director Nigel Stein Acquires 948 Shares Under Non-Executive Director Equity Plan - Kalkine",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS1JadHRzOUNKb20yWjA2cGVob0RFRGtJbFpvZlJGYmlHM1BxaG9wZ0ZJbS11aFBUdXpuaDVTWjVqckJjU284aTVrdEN1ZmJlQmVKYmRxVHdHQlk2aTVzMFRQdnVueU93MnliV0dMR2lWTW1yTGpyWnU1VnBqT01SN3BhSnZBTklhcFFBanByWlAzQ0hkelhpckluMEhKYmRoVUp4bTFHeVFVMmlJU1gtVVJKT3c3T2lKaXhaeU10bS0zQTJXYXBla2xFSzdkbEctRjdzb2lFSm8tb0JaOG1UQw?oc=5",
@@ -48,6 +65,38 @@
       "fingerprint": "27d1b0f6559b8385049dc66cf819b79d8e0155c8"
     },
     {
+      "title": "O2C appoints Kuga Sports as UK distributor - Cycling Industry News",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16c3dUOXlPNElWN1JhVFNOdHpIWnJfdjFaN0dwckdlczA0TFdfTkZzNFBTcUJjdFlidWthcVJmWFJQSEdzODlMbFQyTkZFNzE0N1lDUW15RWdxZVp0cEhTY0JrVTE0WjdvMUgzZHhGQTFFSDNtSkx2dEdrMlc?oc=5",
+      "source": "Cycling Industry News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE16c3dUOXlPNElWN1JhVFNOdHpIWnJfdjFaN0dwckdlczA0TFdfTkZzNFBTcUJjdFlidWthcVJmWFJQSEdzODlMbFQyTkZFNzE0N1lDUW15RWdxZVp0cEhTY0JrVTE0WjdvMUgzZHhGQTFFSDNtSkx2dEdrMlc?oc=5\" target=\"_blank\">O2C appoints Kuga Sports as UK distributor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cycling Industry News</font>",
+      "feed_group": "sector",
+      "feed_title": "Merchants & Distribution \u2014 sector news",
+      "categories": [
+        "Leadership appointment"
+      ],
+      "company": "",
+      "score": 8,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-21T10:50:50+00:00",
+      "fingerprint": "77254bac4687d9543e438a0e9fd143f464c0e6be"
+    },
+    {
+      "title": "St Andrews Timber & Building Supplies makes \u00a31000 donation to CHAS - Scottish Construction Now",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWhmdEk3N080V3VwRlAtWkJGWXFTd2tVZW5CdkM2X3pvSXBQbnVtVTFCNDVkdUVQeFJiR2kzcUpvQVdaNk8yZk1WU21aMTFWM1VUQUVQVmM4QVVfdmptUDh6T1R0b05PMXJUa25felRmSFdjN3ZsQVpoLVlhLU93d2dNdHByMW9IVkVYLXlXaTZLQ0RFYm9fb0pod0JpUjhqeFF0Y2k3YkFDelRjbXVHTFFwUjc?oc=5",
+      "source": "Scottish Construction Now",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWhmdEk3N080V3VwRlAtWkJGWXFTd2tVZW5CdkM2X3pvSXBQbnVtVTFCNDVkdUVQeFJiR2kzcUpvQVdaNk8yZk1WU21aMTFWM1VUQUVQVmM4QVVfdmptUDh6T1R0b05PMXJUa25felRmSFdjN3ZsQVpoLVlhLU93d2dNdHByMW9IVkVYLXlXaTZLQ0RFYm9fb0pod0JpUjhqeFF0Y2k3YkFDelRjbXVHTFFwUjc?oc=5\" target=\"_blank\">St Andrews Timber & Building Supplies makes \u00a31000 donation to CHAS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Scottish Construction Now</font>",
+      "feed_group": "company",
+      "feed_title": "Merchants & Distribution: Smith Brothers Sto \u2026 Stud Track Exterio (8)",
+      "categories": [],
+      "company": "St. Andrews Timber & Building Supplies",
+      "score": 5,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-21T11:43:34+00:00",
+      "fingerprint": "c24dabde191e00d36cb3c19ed048d010b7352c1e"
+    },
+    {
       "title": "Walters State celebrates 71st commencement - Claiborne Progress",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORmZVdktSYzRzbjVxWFJuOERDb1VySGNZb2hBTHpveUJEOU5EbnppSlBKeGwtMC1xbkJ3bFAxSEpzTnQtU2JJSTF5R3VTTkRBemxCU0ZOMGNteWZ5eGlBYlJQU3NLblF3WF83UElGUElVMG92b3NtN0FRYVgtekhreGZoYTc3OWVlU3JGaA?oc=5",
       "source": "Claiborne Progress",
@@ -59,7 +108,7 @@
       "score": 5,
       "rationale": "",
       "likely_roles": "",
-      "published": "2026-12-21T00:18:43+00:00",
+      "published": "2026-12-21T00:22:16+00:00",
       "fingerprint": "531c491c59e31f05dc64f2257fbfc41d13912326"
     }
   ]
