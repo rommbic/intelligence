@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T22:29:43.084933+00:00",
-  "date": "2026-12-21",
-  "count": 6,
+  "generated_at": "2026-12-22T06:06:31.953041+00:00",
+  "date": "2026-12-22",
+  "count": 8,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -82,6 +82,23 @@
       "fingerprint": "77254bac4687d9543e438a0e9fd143f464c0e6be"
     },
     {
+      "title": "Welsh manufacturer boosts production capacity by 29% after factory rethink - Nation.Cymru",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjVPQlBCTktZX0NhQUJwSjdiTXlISmZ0elhRM05Fak5nTGNPWmVQakswV2lVRVBBTElDajBwTWlMbjlaU3hQYWlFeE0yU3AyR2wtTTRGZG5ZRkxuaW1PZDhjendxSVQ4aVhPcWljZWN6dUtOOUlJaFNTVWd0c2Ryd2hzZ2Z2Yl9FRUdFSkktTjdFdVphZzBxVlh3ejl6LVVj?oc=5",
+      "source": "Nation.Cymru",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjVPQlBCTktZX0NhQUJwSjdiTXlISmZ0elhRM05Fak5nTGNPWmVQakswV2lVRVBBTElDajBwTWlMbjlaU3hQYWlFeE0yU3AyR2wtTTRGZG5ZRkxuaW1PZDhjendxSVQ4aVhPcWljZWN6dUtOOUlJaFNTVWd0c2Ryd2hzZ2Z2Yl9FRUdFSkktTjdFdVphZzBxVlh3ejl6LVVj?oc=5\" target=\"_blank\">Welsh manufacturer boosts production capacity by 29% after factory rethink</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nation.Cymru</font>",
+      "feed_group": "signal",
+      "feed_title": "Manufacturing capacity",
+      "categories": [
+        "Manufacturing capacity"
+      ],
+      "company": "",
+      "score": 7,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-22T01:00:11+00:00",
+      "fingerprint": "c52bde4683158950f8a7aacabe8193efe2ced1a6"
+    },
+    {
       "title": "St Andrews Timber & Building Supplies makes \u00a31000 donation to CHAS - Scottish Construction Now",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWhmdEk3N080V3VwRlAtWkJGWXFTd2tVZW5CdkM2X3pvSXBQbnVtVTFCNDVkdUVQeFJiR2kzcUpvQVdaNk8yZk1WU21aMTFWM1VUQUVQVmM4QVVfdmptUDh6T1R0b05PMXJUa25felRmSFdjN3ZsQVpoLVlhLU93d2dNdHByMW9IVkVYLXlXaTZLQ0RFYm9fb0pod0JpUjhqeFF0Y2k3YkFDelRjbXVHTFFwUjc?oc=5",
       "source": "Scottish Construction Now",
@@ -110,6 +127,21 @@
       "likely_roles": "",
       "published": "2026-12-21T00:22:16+00:00",
       "fingerprint": "531c491c59e31f05dc64f2257fbfc41d13912326"
+    },
+    {
+      "title": "How fast does CCF Limited pay its suppliers? - K2 Business Partners",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15YjgteDlKYWpMRTdfNkNWLVFIVlFuZDd6bEFVa1ZZUGRDaXBJbWkxbVp4cm1FZm5VSHdnaGNpSnc2Zlo2N0VvSmlCOFFHa1hTRi1IMC1GRWVmVDdnbjlXeHUxZXJvTkhHSUM4djhmWUFObTlE?oc=5",
+      "source": "K2 Business Partners",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE15YjgteDlKYWpMRTdfNkNWLVFIVlFuZDd6bEFVa1ZZUGRDaXBJbWkxbVp4cm1FZm5VSHdnaGNpSnc2Zlo2N0VvSmlCOFFHa1hTRi1IMC1GRWVmVDdnbjlXeHUxZXJvTkhHSUM4djhmWUFObTlE?oc=5\" target=\"_blank\">How fast does CCF Limited pay its suppliers?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">K2 Business Partners</font>",
+      "feed_group": "company",
+      "feed_title": "Merchants & Distribution: Burton Roofing \u2026 Civils Store (9)",
+      "categories": [],
+      "company": "",
+      "score": 4,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-21T21:42:33+00:00",
+      "fingerprint": "d80627f01f81a8b4161b8c7a8fcd7e79df55e40d"
     }
   ]
 }
