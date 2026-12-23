@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T13:27:51.790326+00:00",
+  "generated_at": "2026-12-23T20:32:41.460402+00:00",
   "date": "2026-12-23",
-  "count": 5,
+  "count": 6,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -46,6 +46,21 @@
       "likely_roles": "",
       "published": "2026-12-23T11:34:29+00:00",
       "fingerprint": "a236f1734b0f6ab2b23a69e6e7ac504f588b525c"
+    },
+    {
+      "title": "Recycled plastic blocks aim to replace 30\u201350% of building materials - Interesting Engineering",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeVZZMlgwMWstU0dYem5DUzVXZ3hsY2lZbjJfVVNMb0l5U1V4djZfaXNfNmtvWWNLN0ZZV0V2VnBybmpKYlBzR1pBckFHNXFNVnRSdktqRThHdjU3S2ItYl82OF8xb2dtQjUxbGd1TVk0Q21uNm9XWTBxd0U1djNibGk1dU9mWXl3YndPcw?oc=5",
+      "source": "Interesting Engineering",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOeVZZMlgwMWstU0dYem5DUzVXZ3hsY2lZbjJfVVNMb0l5U1V4djZfaXNfNmtvWWNLN0ZZV0V2VnBybmpKYlBzR1pBckFHNXFNVnRSdktqRThHdjU3S2ItYl82OF8xb2dtQjUxbGd1TVk0Q21uNm9XWTBxd0U1djNibGk1dU9mWXl3YndPcw?oc=5\" target=\"_blank\">Recycled plastic blocks aim to replace 30\u201350% of building materials</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Interesting Engineering</font>",
+      "feed_group": "company",
+      "feed_title": "Insulation & Fire Protection: A Proctor Group \u2026 British Gypsum (11)",
+      "categories": [],
+      "company": "",
+      "score": 4,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-23T18:03:00+00:00",
+      "fingerprint": "f547b660aaa8312075c016d51a44a81af0997fbc"
     },
     {
       "title": "Omega Pacific Resources Closes First Tranche of $810,000 Flow-Through Private Placement to Fund BC Gold Exploration - kalkine.ca",
