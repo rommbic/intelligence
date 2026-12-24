@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:18:17.828864+00:00",
+  "generated_at": "2026-12-24T10:01:31.757073+00:00",
   "date": "2026-12-24",
   "count": 3,
   "categories": [
@@ -13,6 +13,40 @@
     "New product launch"
   ],
   "items": [
+    {
+      "title": "Hamworthy Heating Expands CPD Offering with Two New Modules - Installer Online",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFZENlMzb0xOWjNzTUlVWTRXc0xLM2NueFRHdkQ2YlViSmhpb3RlYXJ2eExuTDB6R2JXdXpWWWtXckNlLUpULVVtWTlLaGg4S01Pcm1vdTJ5Rmh3SHBndlpVOW1oVmhGZVZqY2hGVXNadUxzSkxhUWpDVzdEb2dNM1Q5ejlKN2dlT2gxc2N6MGNoWnZ0dUExOGhqU0Ridmt6Rm1KOQ?oc=5",
+      "source": "Installer Online",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFZENlMzb0xOWjNzTUlVWTRXc0xLM2NueFRHdkQ2YlViSmhpb3RlYXJ2eExuTDB6R2JXdXpWWWtXckNlLUpULVVtWTlLaGg4S01Pcm1vdTJ5Rmh3SHBndlpVOW1oVmhGZVZqY2hGVXNadUxzSkxhUWpDVzdEb2dNM1Q5ejlKN2dlT2gxc2N6MGNoWnZ0dUExOGhqU0Ridmt6Rm1KOQ?oc=5\" target=\"_blank\">Hamworthy Heating Expands CPD Offering with Two New Modules</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Installer Online</font>",
+      "feed_group": "company",
+      "feed_title": "HVAC & Building Services: Frese \u2026 Heat Exchange Grou (11)",
+      "categories": [
+        "New facility / expansion"
+      ],
+      "company": "Hamworthy Heating",
+      "score": 9,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-24T08:00:51+00:00",
+      "fingerprint": "402bdca686263b6674fd661965e6b2632f96c35d"
+    },
+    {
+      "title": "Alternative Flooring appoints Inga Morris-Blincoe as product development director - Retail Bulletin",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc2RJbGo0cVJkMkdwdDBqWFRYYjZKX2lQYXRvR1Z3UmxuSXhBUV96Yk5OY2VjbmgzTXVyeVhoU25FSkhzUmZpQzJfdy1WOEtuS09LdnJEdEpPaXZTRnQ4bjdaQkdocUZLb1RMS3RLemxvTnFSaUZzblNaOGtiRWg4Z1Y2cDZhMmt5SFp3d1NjWm9PNFRUaVR1VGdNOHJnTWNYeFV3T0Nvd1hMTEtoLXk4dHo2cE9kR0c0X3p2VUJzQ3g4WHNsbjktUzR3TVhnRkx4UU1pQkpFOA?oc=5",
+      "source": "Retail Bulletin",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc2RJbGo0cVJkMkdwdDBqWFRYYjZKX2lQYXRvR1Z3UmxuSXhBUV96Yk5OY2VjbmgzTXVyeVhoU25FSkhzUmZpQzJfdy1WOEtuS09LdnJEdEpPaXZTRnQ4bjdaQkdocUZLb1RMS3RLemxvTnFSaUZzblNaOGtiRWg4Z1Y2cDZhMmt5SFp3d1NjWm9PNFRUaVR1VGdNOHJnTWNYeFV3T0Nvd1hMTEtoLXk4dHo2cE9kR0c0X3p2VUJzQ3g4WHNsbjktUzR3TVhnRkx4UU1pQkpFOA?oc=5\" target=\"_blank\">Alternative Flooring appoints Inga Morris-Blincoe as product development director</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Retail Bulletin</font>",
+      "feed_group": "sector",
+      "feed_title": "Flooring & Tiles \u2014 sector news",
+      "categories": [
+        "Leadership appointment"
+      ],
+      "company": "",
+      "score": 8,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-24T06:46:42+00:00",
+      "fingerprint": "c1eab9a5b3ad21c6ee57887e85ae5295ac2e523a"
+    },
     {
       "title": "Unilin Technologies launches BoardID for wood panel traceability - Timber Trades Journal",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fbVNJUkMweHJlLXljN1pYRk53MGZybWJTU084SDFEX0tsTld1MzR1RVpEckNkdlpVV01PdFY0QnJPa1FNZ2tZQlhkMS1sQlVmMHlIeGhKdDZIdHExUEhtMTR3ZWFoYXVMc0J5QVN6ZDNqN243YVRF?oc=5",
@@ -29,36 +63,6 @@
       "likely_roles": "",
       "published": "2026-12-23T11:34:29+00:00",
       "fingerprint": "a236f1734b0f6ab2b23a69e6e7ac504f588b525c"
-    },
-    {
-      "title": "Recycled plastic blocks aim to replace 30\u201350% of building materials - Interesting Engineering",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeVZZMlgwMWstU0dYem5DUzVXZ3hsY2lZbjJfVVNMb0l5U1V4djZfaXNfNmtvWWNLN0ZZV0V2VnBybmpKYlBzR1pBckFHNXFNVnRSdktqRThHdjU3S2ItYl82OF8xb2dtQjUxbGd1TVk0Q21uNm9XWTBxd0U1djNibGk1dU9mWXl3YndPcw?oc=5",
-      "source": "Interesting Engineering",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOeVZZMlgwMWstU0dYem5DUzVXZ3hsY2lZbjJfVVNMb0l5U1V4djZfaXNfNmtvWWNLN0ZZV0V2VnBybmpKYlBzR1pBckFHNXFNVnRSdktqRThHdjU3S2ItYl82OF8xb2dtQjUxbGd1TVk0Q21uNm9XWTBxd0U1djNibGk1dU9mWXl3YndPcw?oc=5\" target=\"_blank\">Recycled plastic blocks aim to replace 30\u201350% of building materials</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Interesting Engineering</font>",
-      "feed_group": "company",
-      "feed_title": "Insulation & Fire Protection: A Proctor Group \u2026 British Gypsum (11)",
-      "categories": [],
-      "company": "",
-      "score": 4,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-23T18:03:00+00:00",
-      "fingerprint": "f547b660aaa8312075c016d51a44a81af0997fbc"
-    },
-    {
-      "title": "Omega Pacific Closes First Tranche of Non-Brokered Private Placement - Investing News Network",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYlNmcWdpaUFsdWxqamh2aFlnakRTYWV6am9Cdkw4RDhXN1lIX0RpeEpNOWVmY01Ea3V2T01vRUhrdE1mMExRNHNwMEl6emNxRDcxUXFmNWQ0WmstdU9MLW1ZQUZlYjlwT2x5Mm1nTmwtWHNEMk40ZEx4WHcydGJVMUs3TVFjV0UwRTZOYUF5bVNJdmpTcm5wWGtwaw?oc=5",
-      "source": "Investing News Network",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQYlNmcWdpaUFsdWxqamh2aFlnakRTYWV6am9Cdkw4RDhXN1lIX0RpeEpNOWVmY01Ea3V2T01vRUhrdE1mMExRNHNwMEl6emNxRDcxUXFmNWQ0WmstdU9MLW1ZQUZlYjlwT2x5Mm1nTmwtWHNEMk40ZEx4WHcydGJVMUs3TVFjV0UwRTZOYUF5bVNJdmpTcm5wWGtwaw?oc=5\" target=\"_blank\">Omega Pacific Closes First Tranche of Non-Brokered Private Placement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing News Network</font>",
-      "feed_group": "company",
-      "feed_title": "Kitchens & Bathrooms: MKM Building Suppl \u2026 Q4 Bathrooms (10)",
-      "categories": [],
-      "company": "",
-      "score": 4,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-22T22:53:50+00:00",
-      "fingerprint": "f8fd998ed3d33a8ed905823fa4b0071729315955"
     }
   ]
 }
