@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T10:01:31.757073+00:00",
+  "generated_at": "2026-12-24T14:17:01.464369+00:00",
   "date": "2026-12-24",
-  "count": 3,
+  "count": 4,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -63,6 +63,21 @@
       "likely_roles": "",
       "published": "2026-12-23T11:34:29+00:00",
       "fingerprint": "a236f1734b0f6ab2b23a69e6e7ac504f588b525c"
+    },
+    {
+      "title": "BMW i4 Retires After 2026 Model, Its Replacement Has New Batteries and Technology - VOI.ID",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE80ajNNOTBoZ0FpS3VyNzhGZ2tNZUM1UkFGaGJGV1FmMmk0c2E3cmhLaHB3eGNfUldYdkE4ZWRzOF9lS3FY?oc=5",
+      "source": "VOI.ID",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE80ajNNOTBoZ0FpS3VyNzhGZ2tNZUM1UkFGaGJGV1FmMmk0c2E3cmhLaHB3eGNfUldYdkE4ZWRzOF9lS3FY?oc=5\" target=\"_blank\">BMW i4 Retires After 2026 Model, Its Replacement Has New Batteries and Technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VOI.ID</font>",
+      "feed_group": "company",
+      "feed_title": "Insulation & Fire Protection: Kilwaughter Minera \u2026 Owens Corning (12)",
+      "categories": [],
+      "company": "",
+      "score": 4,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-24T00:00:23+00:00",
+      "fingerprint": "dac9779587c47be47aa4ea9f66d196a8538a013e"
     }
   ]
 }
