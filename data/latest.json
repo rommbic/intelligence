@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T19:33:36.575547+00:00",
-  "date": "2026-12-27",
-  "count": 1,
+  "generated_at": "2026-12-28T00:50:03.211168+00:00",
+  "date": "2026-12-28",
+  "count": 0,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -12,23 +12,5 @@
     "Investment / funding",
     "New product launch"
   ],
-  "items": [
-    {
-      "title": "North Wales Manufacturer Increases Production Capacity by 29% Following Toyota Business Support Programme - News from Wales",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWHFDQk5XYWFDSWV6cHZ4RXhRa0NLeF9DbUVCNkNLcE95ampuQmxMRTdpMFVoOUdheFhpVER4MEh6eEJwX0Jrb05TRHNmWDZ4OXJ2eXQxOXRqdjhMVlIyYm1zQ3gzRXJoU1M5aTliR0tOMDBYVXJEdWU5WTdLWExpaGVBbXRrb3E5UUYxSnJyTENYdmhvUWlvckRnWkJKQXJudFN2Q0FmUTJobVBQNkItamFXekk1bVl2ZTY1Ny1ULVF3eTg0ZzI1SmlCM3lRUQ?oc=5",
-      "source": "News from Wales",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQWHFDQk5XYWFDSWV6cHZ4RXhRa0NLeF9DbUVCNkNLcE95ampuQmxMRTdpMFVoOUdheFhpVER4MEh6eEJwX0Jrb05TRHNmWDZ4OXJ2eXQxOXRqdjhMVlIyYm1zQ3gzRXJoU1M5aTliR0tOMDBYVXJEdWU5WTdLWExpaGVBbXRrb3E5UUYxSnJyTENYdmhvUWlvckRnWkJKQXJudFN2Q0FmUTJobVBQNkItamFXekk1bVl2ZTY1Ny1ULVF3eTg0ZzI1SmlCM3lRUQ?oc=5\" target=\"_blank\">North Wales Manufacturer Increases Production Capacity by 29% Following Toyota Business Support Programme</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">News from Wales</font>",
-      "feed_group": "signal",
-      "feed_title": "Manufacturing capacity",
-      "categories": [
-        "Manufacturing capacity"
-      ],
-      "company": "",
-      "score": 7,
-      "rationale": "",
-      "likely_roles": "",
-      "published": "2026-12-26T09:36:45+00:00",
-      "fingerprint": "e60dcc42e3854304d34b0eb5f82b594c501215b2"
-    }
-  ]
+  "items": []
 }
