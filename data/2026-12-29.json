@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T17:03:56.838302+00:00",
+  "generated_at": "2026-12-29T23:19:42.361048+00:00",
   "date": "2026-12-29",
-  "count": 0,
+  "count": 1,
   "categories": [
     "Hiring / job creation",
     "New facility / expansion",
@@ -12,5 +12,24 @@
     "Investment / funding",
     "New product launch"
   ],
-  "items": []
+  "items": [
+    {
+      "title": "British steel industry urges government to release promised \u00a32.5 billion in investment - GMK Center",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNFN5T01vd29LYS1LcDRTekJ0TURKcDB0eV9ULWNDWk9ZeTEwTXJUSUFOVWVOR1l2Z213elFWN1A1NEFjLVpsY1JuZHQ2TEt3WEdiTnVPbXctRU5Bc3BiZl9Wd3dYWFdLNlR6Z0JkMUhDRFFmc1RhelA1SmhpYTIwc1I3dVNTRnM3UmZRRVNxMUxmRzV5azlDemRmdThZbHRianBtd1BXc24xajY1d3RHa3JNd9IBuAFBVV95cUxQUHd0T3VZY3J6cklCdTJZX1A1QjRXWnVycV9lak9YNXAyanhXblpjbngxMnpHejVTWkhDQzd0VDh1ZG56TEhnSlRrdGx2QXN5dldrNTFyTml0MTIySWVZUmtPelFwb3JobEhQY1h0MzFDYzdoUzM3dzVKTFM4SEdBWUZNWmc0aDY3cTRfc3lYZnZRYVpXaXpENmJaZDF1bFA1QTF1djE3OE1VY0c5NHZwRE9ZSGkwQWFH?oc=5",
+      "source": "GMK Center",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQNFN5T01vd29LYS1LcDRTekJ0TURKcDB0eV9ULWNDWk9ZeTEwTXJUSUFOVWVOR1l2Z213elFWN1A1NEFjLVpsY1JuZHQ2TEt3WEdiTnVPbXctRU5Bc3BiZl9Wd3dYWFdLNlR6Z0JkMUhDRFFmc1RhelA1SmhpYTIwc1I3dVNTRnM3UmZRRVNxMUxmRzV5azlDemRmdThZbHRianBtd1BXc24xajY1d3RHa3JNd9IBuAFBVV95cUxQUHd0T3VZY3J6cklCdTJZX1A1QjRXWnVycV9lak9YNXAyanhXblpjbngxMnpHejVTWkhDQzd0VDh1ZG56TEhnSlRrdGx2QXN5dldrNTFyTml0MTIySWVZUmtPelFwb3JobEhQY1h0MzFDYzdoUzM3dzVKTFM4SEdBWUZNWmc0aDY3cTRfc3lYZnZRYVpXaXpENmJaZDF1bFA1QTF1djE3OE1VY0c5NHZwRE9ZSGkwQWFH?oc=5\" target=\"_blank\">British steel industry urges govern",
+      "feed_group": "company",
+      "feed_title": "Masonry, Concrete & Heavyside: British Steel \u2026 Colinwell Masonry (10)",
+      "categories": [
+        "New facility / expansion",
+        "Investment / funding"
+      ],
+      "company": "British Steel",
+      "score": 10,
+      "rationale": "",
+      "likely_roles": "",
+      "published": "2026-12-29T19:23:41+00:00",
+      "fingerprint": "f79039da81f3d4c5b871fce44dc976935291e4b4"
+    }
+  ]
 }
